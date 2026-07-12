@@ -1,0 +1,1769 @@
+2026-06-20 11:19:11,922 - INFO - Application Started
+2026-06-20 11:19:12,073 - INFO - package: mysql.connector.plugins
+2026-06-20 11:19:12,074 - INFO - plugin_name: caching_sha2_password
+2026-06-20 11:19:12,074 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-06-20 11:19:12,074 - INFO - Database Connected Successfully
+2026-06-20 11:22:43,715 - INFO - Application Started
+2026-06-21 11:35:55,874 - INFO - package: mysql.connector.plugins
+2026-06-21 11:35:55,874 - INFO - plugin_name: caching_sha2_password
+2026-06-21 11:35:55,875 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-06-21 11:35:55,921 - INFO - Database Connected Successfully
+2026-06-21 11:35:55,988 - INFO - Member Added : Test User
+2026-06-21 11:48:33,590 - INFO - package: mysql.connector.plugins
+2026-06-21 11:48:33,590 - INFO - plugin_name: caching_sha2_password
+2026-06-21 11:48:33,590 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-06-21 11:48:33,592 - INFO - Database Connected Successfully
+2026-06-21 11:48:33,625 - INFO - User Added : admin1
+2026-06-21 11:48:33,628 - INFO - All Users Retrieved Successfully
+2026-06-21 11:53:05,578 - INFO - package: mysql.connector.plugins
+2026-06-21 11:53:05,579 - INFO - plugin_name: caching_sha2_password
+2026-06-21 11:53:05,579 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-06-21 11:53:05,583 - INFO - Database Connected Successfully
+2026-06-21 11:53:05,591 - ERROR - Add User Error : 1062 (23000): Duplicate entry 'admin1' for key 'users.username'
+2026-06-21 13:32:26,003 - INFO - package: mysql.connector.plugins
+2026-06-21 13:32:26,004 - INFO - plugin_name: caching_sha2_password
+2026-06-21 13:32:26,005 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-06-21 13:32:26,010 - INFO - Database Connected Successfully
+2026-06-21 13:32:26,024 - INFO - Book Added : Java Programming
+2026-06-21 13:35:16,226 - INFO - package: mysql.connector.plugins
+2026-06-21 13:35:16,227 - INFO - plugin_name: caching_sha2_password
+2026-06-21 13:35:16,227 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-06-21 13:35:16,248 - INFO - Database Connected Successfully
+2026-06-21 13:35:16,268 - INFO - Book Issued - Member ID: 1, Book ID: 1
+2026-06-22 12:18:08 | INFO | util.db_connection | Database Connected Successfully
+2026-06-22 12:18:08 | WARNING | util.auth_service | Login failed - incorrect password for: admin
+2026-06-22 12:18:08 | WARNING | util.auth_service | Login failed - username not found: nobody
+2026-06-22 12:18:08 | WARNING | util.auth_service | Login failed - incorrect password for: admin
+2026-06-22 12:18:08 | INFO | util.auth_service | User logged out: None
+2026-06-23 12:00:07 | INFO | util.db_connection | Database Connected Successfully
+2026-06-23 12:02:28 | INFO | util.db_connection | Database Connected Successfully
+2026-06-23 12:03:12 | INFO | util.db_connection | Database Connected Successfully
+2026-06-23 12:04:04 | INFO | util.db_connection | Database Connected Successfully
+2026-06-23 12:04:59 | INFO | util.db_connection | Database Connected Successfully
+2026-06-23 12:04:59 | INFO | dao.user_repository_impl | All Users Retrieved Successfully
+2026-06-23 12:18:27 | INFO | util.db_connection | Database Connected Successfully
+2026-06-23 12:19:49 | WARNING | util.auth_service | Login failed - incorrect password for: admin
+2026-06-23 12:43:57 | WARNING | util.auth_service | Login failed - incorrect password for: admin
+2026-06-23 12:44:52 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-23 12:44:52 | INFO | util.auth_service | Login successful: admin1
+2026-06-23 12:45:34 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-06-23 12:45:34 | INFO | util.auth_service | User logged out: admin1
+2026-06-23 13:23:05 | INFO | util.db_connection | Database Connected Successfully
+2026-06-23 13:23:13 | WARNING | util.auth_service | Login failed - incorrect password for: admin1
+2026-06-23 13:23:25 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-23 13:23:25 | INFO | util.auth_service | Login successful: admin1
+2026-06-23 13:26:42 | INFO | util.db_connection | Database Connected Successfully
+2026-06-23 13:26:49 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-23 13:26:49 | INFO | util.auth_service | Login successful: admin1
+2026-06-23 13:27:22 | INFO | util.decorators | Admin verification before executing add_user
+2026-06-23 13:27:22 | INFO | dao.user_repository_impl | User Added: JaneAdmin
+2026-06-23 13:27:22 | INFO | service.user_service | User Service - User Added: JaneAdmin
+2026-06-23 13:27:38 | INFO | dao.user_repository_impl | All Users Retrieved Successfully
+2026-06-23 13:27:54 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-06-23 13:27:54 | INFO | util.auth_service | User logged out: admin1
+2026-06-23 13:44:36 | INFO | util.db_connection | Database Connected Successfully
+2026-06-23 13:44:48 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-23 13:44:48 | INFO | util.auth_service | Login successful: admin1
+2026-06-23 13:45:40 | INFO | util.decorators | Admin verification before executing update_user
+2026-06-23 13:45:40 | INFO | dao.user_repository_impl | User Updated: 5
+2026-06-23 13:45:40 | INFO | service.user_service | User Service - User Updated: 5
+2026-06-23 13:46:15 | INFO | util.decorators | Admin verification before executing delete_user
+2026-06-23 13:46:15 | INFO | dao.user_repository_impl | User Deleted: 2
+2026-06-23 13:46:15 | INFO | service.user_service | User Service - User Deleted: 2
+2026-06-23 13:46:31 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-06-23 13:46:31 | INFO | util.auth_service | User logged out: admin1
+2026-06-23 13:57:01 | INFO | util.db_connection | Database Connected Successfully
+2026-06-23 13:57:10 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-23 13:57:10 | INFO | util.auth_service | Login successful: admin1
+2026-06-23 13:57:30 | INFO | util.decorators | Admin verification before executing add_user
+2026-06-23 13:57:30 | INFO | dao.user_repository_impl | User Added: john
+2026-06-23 13:57:30 | INFO | service.user_service | User Service - User Added: john
+2026-06-23 13:58:14 | INFO | util.decorators | Admin verification before executing update_user
+2026-06-23 13:58:14 | INFO | dao.user_repository_impl | User Updated: 1
+2026-06-23 13:58:14 | INFO | service.user_service | User Service - User Updated: 1
+2026-06-23 14:11:38 | INFO | util.db_connection | Database Connected Successfully
+2026-06-23 14:12:16 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-23 14:12:16 | INFO | util.auth_service | Login successful: admin1
+2026-06-23 14:14:09 | INFO | util.decorators | Admin verification before executing delete_book
+2026-06-23 14:14:09 | ERROR | dao.book_repository_impl | Delete Book Error : 1451 (23000): Cannot delete or update a parent row: a foreign key constraint fails (`smart_library_db`.`issuerecords`, CONSTRAINT `fk_issue_book` FOREIGN KEY (`book_id`) REFERENCES `books` (`book_id`) ON DELETE RESTRICT ON UPDATE CASCADE)
+2026-06-23 15:31:39 | INFO | util.db_connection | Database Connected Successfully
+2026-06-23 15:31:49 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-23 15:31:49 | INFO | util.auth_service | Login successful: admin1
+2026-06-23 15:32:06 | INFO | util.decorators | Admin verification before executing delete_book
+2026-06-23 15:32:06 | INFO | dao.book_repository_impl | Book Deleted : 9
+2026-06-23 15:32:06 | INFO | service.book_service | Book Service - Book Deleted: 9
+2026-06-23 15:33:46 | INFO | util.decorators | Admin verification before executing update_book
+2026-06-23 15:33:46 | INFO | dao.book_repository_impl | Book Updated : 5
+2026-06-23 15:33:46 | INFO | service.book_service | Book Service - Book Updated: 5
+2026-06-23 15:35:53 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-06-23 15:35:53 | INFO | util.auth_service | User logged out: admin1
+2026-06-23 15:47:19 | INFO | util.db_connection | Database Connected Successfully
+2026-06-23 15:48:16 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-23 15:48:16 | INFO | util.auth_service | Login successful: admin1
+2026-06-23 15:49:18 | INFO | util.decorators | Admin verification before executing add_member
+2026-06-23 15:49:18 | INFO | dao.member_repository_impl | Member Added : Theo
+2026-06-23 15:49:18 | INFO | service.member_service | Member Service - Member Added: Theo
+2026-06-23 15:51:48 | INFO | util.decorators | Admin verification before executing update_member
+2026-06-23 15:51:48 | INFO | dao.member_repository_impl | Member Updated : 7
+2026-06-23 15:51:48 | INFO | service.member_service | Member Service - Member Updated: 7
+2026-06-23 15:52:45 | INFO | util.decorators | Admin verification before executing update_member
+2026-06-23 15:52:45 | INFO | dao.member_repository_impl | Member Updated : 7
+2026-06-23 15:52:45 | INFO | service.member_service | Member Service - Member Updated: 7
+2026-06-23 15:52:56 | INFO | util.decorators | Admin verification before executing delete_member
+2026-06-23 15:52:56 | ERROR | dao.member_repository_impl | Delete Member Error : 1451 (23000): Cannot delete or update a parent row: a foreign key constraint fails (`smart_library_db`.`issuerecords`, CONSTRAINT `fk_issue_member` FOREIGN KEY (`member_id`) REFERENCES `members` (`member_id`) ON DELETE RESTRICT ON UPDATE CASCADE)
+2026-06-23 15:59:56 | INFO | util.db_connection | Database Connected Successfully
+2026-06-23 16:00:18 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-23 16:00:18 | INFO | util.auth_service | Login successful: admin1
+2026-06-23 16:00:24 | INFO | util.decorators | Admin verification before executing delete_member
+2026-06-23 16:00:24 | ERROR | dao.member_repository_impl | Delete Member Error : 1451 (23000): Cannot delete or update a parent row: a foreign key constraint fails (`smart_library_db`.`issuerecords`, CONSTRAINT `fk_issue_member` FOREIGN KEY (`member_id`) REFERENCES `members` (`member_id`) ON DELETE RESTRICT ON UPDATE CASCADE)
+2026-06-23 16:00:24 | ERROR | controller.member_controller | Delete Member Error: 1451 (23000): Cannot delete or update a parent row: a foreign key constraint fails (`smart_library_db`.`issuerecords`, CONSTRAINT `fk_issue_member` FOREIGN KEY (`member_id`) REFERENCES `members` (`member_id`) ON DELETE RESTRICT ON UPDATE CASCADE)
+2026-06-23 16:14:55 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-06-23 16:14:55 | INFO | util.auth_service | User logged out: admin1
+2026-06-23 16:15:01 | INFO | util.db_connection | Database Connected Successfully
+2026-06-23 16:15:10 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-23 16:15:10 | INFO | util.auth_service | Login successful: admin1
+2026-06-23 16:23:02 | INFO | util.decorators | Admin verification before executing return_book
+2026-06-23 16:23:02 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 2
+2026-06-23 16:23:02 | INFO | service.issue_service | Issue Service - Book Returned: 2
+2026-06-23 16:29:03 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-06-23 16:29:03 | INFO | util.auth_service | User logged out: admin1
+2026-06-23 16:33:42 | INFO | util.db_connection | Database Connected Successfully
+2026-06-23 16:34:30 | WARNING | util.auth_service | Login failed - username not found: theo
+2026-06-23 16:34:51 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-23 16:34:51 | INFO | util.auth_service | Login successful: admin1
+2026-06-23 16:35:37 | ERROR | controller.fine_controller | Error Details: No fine record found for Member ID 5
+2026-06-23 16:50:57 | ERROR | controller.fine_controller | Error Details: No valid fine found for Issue ID 4
+2026-06-23 16:59:17 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-06-23 16:59:17 | INFO | util.auth_service | User logged out: admin1
+2026-06-23 19:17:55 | INFO | util.db_connection | Database Connected Successfully
+2026-06-23 19:18:02 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-23 19:18:02 | INFO | util.auth_service | Login successful: admin1
+2026-06-23 19:18:33 | INFO | util.decorators | Admin verification before executing add_user
+2026-06-23 19:18:33 | INFO | dao.user_repository_impl | User Added: testuser
+2026-06-23 19:18:33 | INFO | service.user_service | User Service - User Added: testuser
+2026-06-23 19:20:10 | INFO | dao.user_repository_impl | All Users Retrieved Successfully
+2026-06-23 19:20:37 | INFO | util.decorators | Admin verification before executing update_user
+2026-06-23 19:20:37 | INFO | dao.user_repository_impl | User Updated: 7
+2026-06-23 19:20:37 | INFO | service.user_service | User Service - User Updated: 7
+2026-06-23 19:20:56 | INFO | util.decorators | Admin verification before executing delete_user
+2026-06-23 19:20:56 | INFO | dao.user_repository_impl | User Deleted: 7
+2026-06-23 19:20:56 | INFO | service.user_service | User Service - User Deleted: 7
+2026-06-23 19:21:49 | INFO | util.decorators | Admin verification before executing add_member
+2026-06-23 19:21:49 | ERROR | dao.member_repository_impl | Add Member Error : 1062 (23000): Duplicate entry 'test@gmail.com' for key 'members.email'
+2026-06-23 19:23:59 | INFO | util.decorators | Admin verification before executing update_member
+2026-06-23 19:23:59 | INFO | dao.member_repository_impl | Member Updated : 7
+2026-06-23 19:23:59 | INFO | service.member_service | Member Service - Member Updated: 7
+2026-06-23 19:25:16 | INFO | util.decorators | Admin verification before executing delete_member
+2026-06-23 19:25:16 | INFO | dao.member_repository_impl | Member Deleted : 6
+2026-06-23 19:25:16 | INFO | service.member_service | Member Service - Member Deleted: 6
+2026-06-23 19:26:58 | INFO | util.decorators | Admin verification before executing add_book
+2026-06-23 19:26:58 | INFO | dao.book_repository_impl | Book Added : Advanced Python Programming
+2026-06-23 19:26:58 | INFO | service.book_service | Book Service - Book Added: Advanced Python Programming
+2026-06-23 19:27:33 | INFO | util.iterators | BookIterator created with 9 books
+2026-06-23 19:27:33 | INFO | util.iterators | BookIterator reached end of collection
+2026-06-23 19:31:54 | INFO | util.decorators | Admin verification before executing update_book
+2026-06-23 19:31:54 | INFO | dao.book_repository_impl | Book Updated : 10
+2026-06-23 19:31:54 | INFO | service.book_service | Book Service - Book Updated: 10
+2026-06-23 19:32:17 | INFO | util.decorators | Admin verification before executing delete_book
+2026-06-23 19:32:17 | INFO | dao.book_repository_impl | Book Deleted : 10
+2026-06-23 19:32:17 | INFO | service.book_service | Book Service - Book Deleted: 10
+2026-06-23 19:33:28 | INFO | util.decorators | Admin verification before executing add_member
+2026-06-23 19:33:28 | INFO | dao.member_repository_impl | Member Added : theo
+2026-06-23 19:33:28 | INFO | service.member_service | Member Service - Member Added: theo
+2026-06-23 19:36:45 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-06-23 19:36:45 | INFO | util.auth_service | User logged out: admin1
+2026-06-23 19:36:50 | INFO | util.db_connection | Database Connected Successfully
+2026-06-23 19:36:56 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-23 19:36:56 | INFO | util.auth_service | Login successful: admin1
+2026-06-23 19:37:27 | INFO | util.decorators | Admin verification before executing add_member
+2026-06-23 19:37:27 | INFO | dao.member_repository_impl | Member Added : th
+2026-06-23 19:37:27 | INFO | service.member_service | Member Service - Member Added: th
+2026-06-23 19:40:22 | INFO | util.decorators | Admin verification before executing issue_book
+2026-06-23 19:40:22 | INFO | dao.issue_repository_impl | Book Issued - Member ID: 5, Book ID: 2
+2026-06-23 19:40:22 | INFO | service.issue_service | Issue Service - Book Issued: 2
+2026-06-23 19:41:57 | INFO | util.decorators | Admin verification before executing return_book
+2026-06-23 19:41:57 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 7
+2026-06-23 19:41:57 | INFO | service.issue_service | Issue Service - Book Returned: 7
+2026-06-23 19:42:50 | INFO | util.generators | Generating overdue book records
+2026-06-23 19:42:50 | INFO | util.generators | Overdue Record Found: 5
+2026-06-23 19:43:39 | ERROR | controller.fine_controller | Error Details: No valid fine found for Issue ID 5
+2026-06-23 19:44:10 | INFO | util.decorators | Admin verification before executing pay_fine
+2026-06-23 19:44:10 | INFO | dao.fine_repository_impl | Fine Paid - Fine ID: 2
+2026-06-23 19:44:10 | INFO | service.fine_service | Fine Service - Fine Paid: 2
+2026-06-23 19:44:50 | INFO | util.decorators | Admin verification before executing pay_fine
+2026-06-23 19:44:50 | INFO | dao.fine_repository_impl | Fine Paid - Fine ID: 1
+2026-06-23 19:44:50 | INFO | service.fine_service | Fine Service - Fine Paid: 1
+2026-06-23 20:11:05 | INFO | util.db_connection | Database Connected Successfully
+2026-06-23 20:11:11 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-23 20:11:11 | INFO | util.auth_service | Login successful: admin1
+2026-06-23 20:11:32 | ERROR | dao.fine_repository_impl | Get Fine Error : name 'row' is not defined
+2026-06-23 20:14:03 | INFO | util.db_connection | Database Connected Successfully
+2026-06-23 20:14:13 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-23 20:14:13 | INFO | util.auth_service | Login successful: admin1
+2026-06-23 20:14:20 | ERROR | dao.fine_repository_impl | Get Fine Error : name 'row' is not defined
+2026-06-23 20:14:59 | INFO | util.db_connection | Database Connected Successfully
+2026-06-23 20:15:06 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-23 20:15:06 | INFO | util.auth_service | Login successful: admin1
+2026-06-23 20:15:13 | ERROR | dao.fine_repository_impl | Get Fine Error : list index out of range
+2026-06-23 20:18:01 | INFO | util.db_connection | Database Connected Successfully
+2026-06-23 20:18:10 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-23 20:18:10 | INFO | util.auth_service | Login successful: admin1
+2026-06-23 20:25:09 | INFO | util.db_connection | Database Connected Successfully
+2026-06-23 20:25:18 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-23 20:25:18 | INFO | util.auth_service | Login successful: admin1
+2026-06-23 20:27:38 | INFO | util.db_connection | Database Connected Successfully
+2026-06-23 20:27:47 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-23 20:27:47 | INFO | util.auth_service | Login successful: admin1
+2026-06-23 20:35:31 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-06-23 20:35:31 | INFO | util.auth_service | User logged out: admin1
+2026-06-23 20:35:33 | INFO | util.db_connection | Database Connected Successfully
+2026-06-23 20:35:40 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-23 20:35:40 | INFO | util.auth_service | Login successful: admin1
+2026-06-23 20:45:04 | INFO | util.decorators | Admin verification before executing issue_book
+2026-06-23 20:45:04 | ERROR | controller.issue_controller | Error Details: Book ID 9 not found
+2026-06-23 20:46:34 | INFO | util.decorators | Admin verification before executing issue_book
+2026-06-23 20:46:34 | ERROR | controller.issue_controller | Error Details: Member ID 11 not found
+2026-06-23 20:47:32 | INFO | util.decorators | Admin verification before executing return_book
+2026-06-23 20:47:32 | INFO | service.issue_service | Issue Service - Book Returned: 8
+2026-06-23 20:48:19 | ERROR | controller.fine_controller | Error Details: No valid fine found for Issue ID 8
+2026-06-23 20:49:29 | INFO | util.decorators | Admin verification before executing delete_book
+2026-06-23 20:49:29 | ERROR | controller.book_controller | Error Details: Book ID 0 not found
+2026-06-23 20:50:17 | INFO | util.decorators | Admin verification before executing delete_member
+2026-06-23 20:50:17 | ERROR | dao.member_repository_impl | Delete Member Error : 1451 (23000): Cannot delete or update a parent row: a foreign key constraint fails (`smart_library_db`.`issuerecords`, CONSTRAINT `fk_issue_member` FOREIGN KEY (`member_id`) REFERENCES `members` (`member_id`) ON DELETE RESTRICT ON UPDATE CASCADE)
+2026-06-23 20:50:58 | INFO | util.decorators | Admin verification before executing delete_book
+2026-06-23 20:50:58 | ERROR | dao.book_repository_impl | Delete Book Error : 1451 (23000): Cannot delete or update a parent row: a foreign key constraint fails (`smart_library_db`.`issuerecords`, CONSTRAINT `fk_issue_book` FOREIGN KEY (`book_id`) REFERENCES `books` (`book_id`) ON DELETE RESTRICT ON UPDATE CASCADE)
+2026-06-23 20:50:58 | ERROR | controller.book_controller | Delete Book Error: 1451 (23000): Cannot delete or update a parent row: a foreign key constraint fails (`smart_library_db`.`issuerecords`, CONSTRAINT `fk_issue_book` FOREIGN KEY (`book_id`) REFERENCES `books` (`book_id`) ON DELETE RESTRICT ON UPDATE CASCADE)
+2026-06-23 20:51:06 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-06-23 20:51:06 | INFO | util.auth_service | User logged out: admin1
+2026-06-23 20:58:22 | INFO | util.db_connection | Database Connected Successfully
+2026-06-23 20:58:29 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-23 20:58:29 | INFO | util.auth_service | Login successful: admin1
+2026-06-23 20:58:38 | INFO | util.decorators | Admin verification before executing return_book
+2026-06-23 20:58:38 | ERROR | dao.issue_repository_impl | Return Book Error : IssueNotFoundException: Issue Record ID 99 not found
+2026-06-23 20:58:38 | ERROR | controller.issue_controller | Return Book Error: IssueNotFoundException: Issue Record ID 99 not found
+2026-06-23 20:59:27 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-06-23 20:59:27 | INFO | util.auth_service | User logged out: admin1
+2026-06-23 22:27:55 | INFO | util.db_connection | Database Connected Successfully
+2026-06-23 22:27:55 | INFO | util.jwt_util | Token generated for user: admin
+2026-06-23 22:27:55 | INFO | util.auth_service | Login successful: admin
+2026-06-23 22:27:55 | WARNING | util.auth_service | Login failed - username not found: invalid_user
+2026-06-23 22:27:55 | INFO | util.generators | Generating overdue book records
+2026-06-23 22:27:55 | INFO | util.generators | Overdue Record Found: 1
+2026-06-23 22:27:55 | INFO | util.generators | Generating overdue book records
+2026-06-23 22:27:55 | INFO | util.iterators | BookIterator created with 2 books
+2026-06-23 22:27:55 | INFO | util.iterators | BookIterator reached end of collection
+2026-06-23 22:27:55 | INFO | util.iterators | BookIterator created with 0 books
+2026-06-23 22:27:55 | INFO | util.iterators | BookIterator reached end of collection
+2026-06-23 22:27:55 | INFO | util.jwt_util | Token generated for user: admin
+2026-06-23 22:27:55 | INFO | util.jwt_util | Token verified successfully
+2026-06-23 22:27:55 | INFO | util.jwt_util | Token generated for user: admin
+2026-06-23 22:27:55 | INFO | util.jwt_util | Token decoded for user: admin
+2026-06-24 09:44:54 | INFO | util.db_connection | Database Connected Successfully
+2026-06-24 09:45:02 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-24 09:45:02 | INFO | util.auth_service | Login successful: admin1
+2026-06-24 09:45:12 | INFO | util.iterators | BookIterator created with 8 books
+2026-06-24 09:45:12 | INFO | util.iterators | BookIterator reached end of collection
+2026-06-24 09:45:36 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-06-24 09:45:36 | INFO | util.auth_service | User logged out: admin1
+2026-06-24 12:14:49 | INFO | util.db_connection | Database Connected Successfully
+2026-06-24 12:14:59 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-24 12:14:59 | INFO | util.auth_service | Login successful: admin1
+2026-06-24 12:15:40 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-06-24 12:15:40 | INFO | util.auth_service | User logged out: admin1
+2026-06-25 11:50:35 | INFO | util.db_connection | Database Connected Successfully
+2026-06-25 11:50:44 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-25 11:50:44 | INFO | util.auth_service | Login successful: admin1
+2026-06-25 11:52:00 | INFO | util.decorators | Admin verification before executing add_member
+2026-06-25 11:52:01 | INFO | dao.member_repository_impl | Member Added : dilip 
+2026-06-25 11:52:01 | INFO | service.member_service | Member Service - Member Added: dilip 
+2026-06-25 11:53:53 | INFO | util.decorators | Admin verification before executing update_member
+2026-06-25 11:53:53 | ERROR | dao.member_repository_impl | Update Member Error : 1062 (23000): Duplicate entry '' for key 'members.email'
+2026-06-25 12:02:14 | INFO | util.db_connection | Database Connected Successfully
+2026-06-25 12:02:21 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-25 12:02:21 | INFO | util.auth_service | Login successful: admin1
+2026-06-25 12:02:42 | INFO | util.decorators | Admin verification before executing update_member
+2026-06-25 12:02:42 | INFO | dao.member_repository_impl | Member Updated : 11
+2026-06-25 12:02:42 | INFO | service.member_service | Member Service - Member Updated: 11
+2026-06-25 12:02:58 | INFO | util.decorators | Admin verification before executing delete_member
+2026-06-25 12:02:58 | INFO | dao.member_repository_impl | Member Deleted : 9
+2026-06-25 12:02:58 | INFO | service.member_service | Member Service - Member Deleted: 9
+2026-06-25 12:04:08 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-06-25 12:04:08 | INFO | util.auth_service | User logged out: admin1
+2026-06-25 12:04:47 | INFO | util.db_connection | Database Connected Successfully
+2026-06-25 12:04:55 | WARNING | util.auth_service | Login failed - username not found: 1
+2026-06-25 12:05:02 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-25 12:05:02 | INFO | util.auth_service | Login successful: admin1
+2026-06-25 12:05:22 | INFO | util.decorators | Admin verification before executing add_user
+2026-06-25 12:05:22 | INFO | dao.user_repository_impl | User Added: siya
+2026-06-25 12:05:22 | INFO | service.user_service | User Service - User Added: siya
+2026-06-25 12:50:53 | WARNING | util.jwt_util | Cannot decode - token expired: Signature has expired
+2026-06-25 12:50:53 | INFO | util.auth_service | User logged out: None
+2026-06-25 13:04:18 | INFO | util.db_connection | Database Connected Successfully
+2026-06-25 13:04:25 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-25 13:04:25 | INFO | util.auth_service | Login successful: admin1
+2026-06-25 13:05:37 | INFO | util.decorators | Admin verification before executing update_user
+2026-06-25 13:05:37 | INFO | dao.user_repository_impl | User Updated: 8
+2026-06-25 13:05:37 | INFO | service.user_service | User Service - User Updated: 8
+2026-06-25 13:05:45 | INFO | dao.user_repository_impl | All Users Retrieved Successfully
+2026-06-25 13:06:20 | INFO | util.decorators | Admin verification before executing update_book
+2026-06-25 13:06:20 | INFO | dao.book_repository_impl | Book Updated : 8
+2026-06-25 13:06:20 | INFO | service.book_service | Book Service - Book Updated: 8
+2026-06-25 13:07:11 | ERROR | controller.book_controller | Error Details: No books found for keyword '90'
+2026-06-26 09:54:10 | INFO | util.db_connection | Database Connected Successfully
+2026-06-26 09:54:41 | WARNING | util.auth_service | Login failed - incorrect password for: JaneJohn
+2026-06-26 09:54:57 | INFO | util.jwt_util | Token generated for user: JaneJohn
+2026-06-26 09:54:57 | INFO | util.auth_service | Login successful: JaneJohn
+2026-06-26 09:56:03 | INFO | util.decorators | Admin verification before executing issue_book
+2026-06-26 09:56:03 | INFO | dao.issue_repository_impl | Book Issued - Member ID: 11, Book ID: 5
+2026-06-26 09:56:03 | INFO | service.issue_service | Issue Service - Book Issued: 5
+2026-06-26 10:05:34 | INFO | util.jwt_util | Token decoded for user: JaneJohn
+2026-06-26 10:05:34 | INFO | util.auth_service | User logged out: JaneJohn
+2026-06-28 17:35:23 | INFO | util.db_connection | Database Connected Successfully
+2026-06-28 17:35:23 | INFO | dao.user_repository_impl | User Added: test_user
+2026-06-28 17:35:23 | INFO | dao.user_repository_impl | User Updated: 1
+2026-06-28 17:35:23 | INFO | dao.user_repository_impl | User Deleted: 1
+2026-06-28 17:38:32 | INFO | util.db_connection | Database Connected Successfully
+2026-06-28 17:38:32 | INFO | util.jwt_util | Token generated for user: admin
+2026-06-28 17:38:32 | INFO | util.auth_service | Login successful: admin
+2026-06-28 17:38:32 | WARNING | util.auth_service | Login failed - username not found: invalid_user
+2026-06-28 17:38:32 | INFO | dao.book_repository_impl | Book Added : Clean Code
+2026-06-28 17:38:32 | INFO | dao.book_repository_impl | Book Updated : 1
+2026-06-28 17:38:32 | INFO | dao.book_repository_impl | Book Deleted : 1
+2026-06-28 17:38:32 | ERROR | dao.fine_repository_impl | Calculate Fine Error : 'int' object has no attribute 'days'
+2026-06-28 17:38:32 | INFO | dao.fine_repository_impl | Fine Paid - Fine ID: 1
+2026-06-28 17:38:32 | INFO | dao.issue_repository_impl | Book Issued - Member ID: 1, Book ID: 1
+2026-06-28 17:38:32 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 1
+2026-06-28 17:38:32 | INFO | util.jwt_util | Token generated for user: admin
+2026-06-28 17:38:32 | INFO | util.jwt_util | Token verified successfully
+2026-06-28 17:38:32 | INFO | util.jwt_util | Token generated for user: admin
+2026-06-28 17:38:32 | INFO | util.jwt_util | Token decoded for user: admin
+2026-06-28 17:38:32 | INFO | dao.member_repository_impl | Member Added : John Doe
+2026-06-28 17:38:32 | INFO | dao.member_repository_impl | Member Updated : 1
+2026-06-28 17:38:32 | INFO | dao.member_repository_impl | Member Deleted : 1
+2026-06-28 17:38:32 | INFO | dao.user_repository_impl | User Added: test_user
+2026-06-28 17:38:32 | INFO | dao.user_repository_impl | User Updated: 1
+2026-06-28 17:38:32 | INFO | dao.user_repository_impl | User Deleted: 1
+2026-06-28 17:55:16 | INFO | util.db_connection | Database Connected Successfully
+2026-06-28 17:55:16 | INFO | util.jwt_util | Token generated for user: admin
+2026-06-28 17:55:16 | INFO | util.auth_service | Login successful: admin
+2026-06-28 17:55:17 | WARNING | util.auth_service | Login failed - username not found: invalid_user
+2026-06-28 17:55:17 | INFO | dao.book_repository_impl | Book Added : Clean Code
+2026-06-28 17:55:17 | INFO | dao.book_repository_impl | Book Updated : 1
+2026-06-28 17:55:17 | INFO | dao.book_repository_impl | Book Deleted : 1
+2026-06-28 17:55:17 | INFO | dao.fine_repository_impl | Fine Created - Issue ID: 1, Amount: 50
+2026-06-28 17:55:17 | INFO | dao.fine_repository_impl | Fine Paid - Fine ID: 1
+2026-06-28 17:55:17 | INFO | dao.issue_repository_impl | Book Issued - Member ID: 1, Book ID: 1
+2026-06-28 17:55:17 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 1
+2026-06-28 17:55:17 | INFO | util.jwt_util | Token generated for user: admin
+2026-06-28 17:55:17 | INFO | util.jwt_util | Token verified successfully
+2026-06-28 17:55:17 | INFO | util.jwt_util | Token generated for user: admin
+2026-06-28 17:55:17 | INFO | util.jwt_util | Token decoded for user: admin
+2026-06-28 17:55:17 | INFO | dao.member_repository_impl | Member Added : John Doe
+2026-06-28 17:55:17 | INFO | dao.member_repository_impl | Member Updated : 1
+2026-06-28 17:55:17 | INFO | dao.member_repository_impl | Member Deleted : 1
+2026-06-28 17:55:17 | INFO | dao.user_repository_impl | User Added: test_user
+2026-06-28 17:55:17 | INFO | dao.user_repository_impl | User Updated: 1
+2026-06-28 17:55:17 | INFO | dao.user_repository_impl | User Deleted: 1
+2026-06-28 17:56:09 | INFO | util.db_connection | Database Connected Successfully
+2026-06-28 17:56:09 | INFO | util.jwt_util | Token generated for user: admin
+2026-06-28 17:56:09 | INFO | util.auth_service | Login successful: admin
+2026-06-28 17:56:09 | WARNING | util.auth_service | Login failed - username not found: invalid_user
+2026-06-28 17:56:09 | INFO | dao.book_repository_impl | Book Added : Clean Code
+2026-06-28 17:56:09 | INFO | dao.book_repository_impl | Book Updated : 1
+2026-06-28 17:56:09 | INFO | dao.book_repository_impl | Book Deleted : 1
+2026-06-28 17:56:09 | INFO | dao.fine_repository_impl | Fine Created - Issue ID: 1, Amount: 50
+2026-06-28 17:56:09 | INFO | dao.fine_repository_impl | Fine Paid - Fine ID: 1
+2026-06-28 17:56:09 | INFO | dao.issue_repository_impl | Book Issued - Member ID: 1, Book ID: 1
+2026-06-28 17:56:09 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 1
+2026-06-28 17:56:09 | INFO | util.jwt_util | Token generated for user: admin
+2026-06-28 17:56:09 | INFO | util.jwt_util | Token verified successfully
+2026-06-28 17:56:09 | INFO | util.jwt_util | Token generated for user: admin
+2026-06-28 17:56:09 | INFO | util.jwt_util | Token decoded for user: admin
+2026-06-28 17:56:09 | INFO | dao.member_repository_impl | Member Added : John Doe
+2026-06-28 17:56:09 | INFO | dao.member_repository_impl | Member Updated : 1
+2026-06-28 17:56:09 | INFO | dao.member_repository_impl | Member Deleted : 1
+2026-06-28 17:56:09 | INFO | dao.user_repository_impl | User Added: test_user
+2026-06-28 17:56:09 | INFO | dao.user_repository_impl | User Updated: 1
+2026-06-28 17:56:09 | INFO | dao.user_repository_impl | User Deleted: 1
+2026-06-28 21:10:34 | INFO | util.db_connection | Database Connected Successfully
+2026-06-28 21:10:48 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-28 21:10:48 | INFO | util.auth_service | Login successful: admin1
+2026-06-28 21:11:35 | INFO | util.decorators | Admin verification before executing issue_book
+2026-06-28 21:11:35 | ERROR | controller.issue_controller | Error Details: Member ID 99 not found
+2026-06-28 21:12:04 | INFO | util.decorators | Admin verification before executing issue_book
+2026-06-28 21:12:04 | ERROR | controller.issue_controller | Error Details: Member ID 8 not found
+2026-06-28 21:13:51 | INFO | util.decorators | Admin verification before executing issue_book
+2026-06-28 21:13:51 | INFO | dao.issue_repository_impl | Book Issued - Member ID: 11, Book ID: 4
+2026-06-28 21:13:51 | INFO | service.issue_service | Issue Service - Book Issued: 4
+2026-06-28 21:14:40 | INFO | util.decorators | Admin verification before executing return_book
+2026-06-28 21:14:40 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 9
+2026-06-28 21:14:40 | INFO | service.issue_service | Issue Service - Book Returned: 9
+2026-06-28 21:16:28 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-06-28 21:16:28 | INFO | util.auth_service | User logged out: admin1
+2026-06-29 16:53:31 | INFO | util.db_connection | Database Connected Successfully
+2026-06-29 16:53:31 | INFO | util.jwt_util | Token generated for user: admin
+2026-06-29 16:53:31 | INFO | util.auth_service | Login successful: admin
+2026-06-29 16:53:31 | WARNING | util.auth_service | Login failed - username not found: invalid_user
+2026-06-29 16:53:31 | WARNING | util.auth_service | Login failed - incorrect password for: admin
+2026-06-29 16:55:12 | INFO | util.db_connection | Database Connected Successfully
+2026-06-29 16:55:12 | INFO | util.jwt_util | Token generated for user: admin
+2026-06-29 16:55:12 | INFO | util.auth_service | Login successful: admin
+2026-06-29 16:55:12 | WARNING | util.auth_service | Login failed - username not found: invalid_user
+2026-06-29 16:55:12 | WARNING | util.auth_service | Login failed - incorrect password for: admin
+2026-06-29 16:55:12 | INFO | dao.book_repository_impl | Book Added : Clean Code
+2026-06-29 16:55:12 | INFO | dao.book_repository_impl | Book Updated : 1
+2026-06-29 16:55:12 | INFO | dao.book_repository_impl | Book Deleted : 1
+2026-06-29 16:55:12 | INFO | dao.fine_repository_impl | Fine Created - Issue ID: 1, Amount: 50
+2026-06-29 16:55:12 | INFO | dao.fine_repository_impl | Fine Paid - Fine ID: 1
+2026-06-29 16:55:12 | INFO | dao.issue_repository_impl | Book Issued - Member ID: 1, Book ID: 1
+2026-06-29 16:55:12 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 1
+2026-06-29 16:55:12 | INFO | util.jwt_util | Token generated for user: admin
+2026-06-29 16:55:12 | INFO | util.jwt_util | Token verified successfully
+2026-06-29 16:55:12 | INFO | util.jwt_util | Token generated for user: admin
+2026-06-29 16:55:12 | INFO | util.jwt_util | Token decoded for user: admin
+2026-06-29 16:55:12 | INFO | dao.member_repository_impl | Member Added : John Doe
+2026-06-29 16:55:12 | INFO | dao.member_repository_impl | Member Updated : 1
+2026-06-29 16:55:12 | INFO | dao.member_repository_impl | Member Deleted : 1
+2026-06-29 16:55:12 | INFO | dao.user_repository_impl | User Added: test_user
+2026-06-29 16:55:12 | INFO | dao.user_repository_impl | User Updated: 1
+2026-06-29 16:55:12 | INFO | dao.user_repository_impl | User Deleted: 1
+2026-06-29 16:59:03 | INFO | util.db_connection | Database Connected Successfully
+2026-06-29 16:59:03 | INFO | util.jwt_util | Token generated for user: admin
+2026-06-29 16:59:03 | INFO | util.auth_service | Login successful: admin
+2026-06-29 16:59:03 | WARNING | util.auth_service | Login failed - username not found: invalid_user
+2026-06-29 16:59:03 | WARNING | util.auth_service | Login failed - incorrect password for: admin
+2026-06-29 16:59:03 | INFO | dao.book_repository_impl | Book Added : Clean Code
+2026-06-29 16:59:03 | INFO | dao.book_repository_impl | Book Updated : 1
+2026-06-29 16:59:03 | INFO | dao.book_repository_impl | Book Deleted : 1
+2026-06-29 16:59:03 | INFO | dao.fine_repository_impl | Fine Created - Issue ID: 1, Amount: 50
+2026-06-29 16:59:03 | INFO | dao.fine_repository_impl | Fine Paid - Fine ID: 1
+2026-06-29 16:59:03 | INFO | dao.issue_repository_impl | Book Issued - Member ID: 1, Book ID: 1
+2026-06-29 16:59:03 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 1
+2026-06-29 16:59:03 | INFO | util.jwt_util | Token generated for user: admin
+2026-06-29 16:59:03 | INFO | util.jwt_util | Token verified successfully
+2026-06-29 16:59:03 | INFO | util.jwt_util | Token generated for user: admin
+2026-06-29 16:59:03 | INFO | util.jwt_util | Token decoded for user: admin
+2026-06-29 16:59:03 | INFO | dao.member_repository_impl | Member Added : John Doe
+2026-06-29 16:59:03 | INFO | dao.member_repository_impl | Member Updated : 1
+2026-06-29 16:59:03 | INFO | dao.member_repository_impl | Member Deleted : 1
+2026-06-29 16:59:03 | INFO | dao.user_repository_impl | User Added: test_user
+2026-06-29 16:59:03 | INFO | dao.user_repository_impl | User Updated: 1
+2026-06-29 16:59:03 | INFO | dao.user_repository_impl | User Deleted: 1
+2026-06-29 18:36:56 | INFO | util.db_connection | Database Connected Successfully
+2026-06-29 18:37:03 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-29 18:37:03 | INFO | util.auth_service | Login successful: admin1
+2026-06-29 18:37:52 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-06-29 18:37:52 | INFO | util.auth_service | User logged out: admin1
+2026-06-29 18:37:56 | INFO | util.db_connection | Database Connected Successfully
+2026-06-29 18:38:03 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-29 18:38:03 | INFO | util.auth_service | Login successful: admin1
+2026-06-29 18:38:29 | INFO | util.db_connection | Database Connected Successfully
+2026-06-29 18:38:35 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-29 18:38:35 | INFO | util.auth_service | Login successful: admin1
+2026-06-29 18:39:03 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-06-29 18:39:03 | INFO | util.auth_service | User logged out: admin1
+2026-06-29 18:39:08 | INFO | util.db_connection | Database Connected Successfully
+2026-06-29 18:39:14 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-29 18:39:14 | INFO | util.auth_service | Login successful: admin1
+2026-06-29 18:39:48 | INFO | util.decorators | Admin verification before executing add_user
+2026-06-29 18:39:48 | INFO | dao.user_repository_impl | User Added: Alia
+2026-06-29 18:39:48 | INFO | service.user_service | User Service - User Added: Alia
+2026-06-29 18:40:26 | INFO | dao.user_repository_impl | All Users Retrieved Successfully
+2026-06-29 18:40:56 | INFO | util.decorators | Admin verification before executing delete_user
+2026-06-29 18:40:56 | ERROR | controller.user_controller | Error Details: User ID 90 not found
+2026-06-29 18:46:35 | INFO | util.decorators | Admin verification before executing add_book
+2026-06-29 18:46:35 | INFO | dao.book_repository_impl | Book Added : Java
+2026-06-29 18:46:35 | INFO | service.book_service | Book Service - Book Added: Java
+2026-06-29 18:47:08 | INFO | util.iterators | BookIterator created with 9 books
+2026-06-29 18:47:08 | INFO | util.iterators | BookIterator reached end of collection
+2026-06-29 18:47:51 | INFO | util.decorators | Admin verification before executing update_book
+2026-06-29 18:47:51 | INFO | dao.book_repository_impl | Book Updated : 11
+2026-06-29 18:47:51 | INFO | service.book_service | Book Service - Book Updated: 11
+2026-06-29 18:47:58 | INFO | util.decorators | Admin verification before executing delete_book
+2026-06-29 18:47:58 | INFO | dao.book_repository_impl | Book Deleted : 11
+2026-06-29 18:47:58 | INFO | service.book_service | Book Service - Book Deleted: 11
+2026-06-29 18:48:03 | INFO | util.iterators | BookIterator created with 8 books
+2026-06-29 18:48:03 | INFO | util.iterators | BookIterator reached end of collection
+2026-06-29 18:49:12 | INFO | util.decorators | Admin verification before executing add_member
+2026-06-29 18:49:12 | INFO | dao.member_repository_impl | Member Added : diana
+2026-06-29 18:49:12 | INFO | service.member_service | Member Service - Member Added: diana
+2026-06-29 18:53:19 | INFO | util.decorators | Admin verification before executing delete_member
+2026-06-29 18:53:24 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-06-29 18:53:24 | INFO | util.auth_service | User logged out: admin1
+2026-06-29 18:53:42 | INFO | util.db_connection | Database Connected Successfully
+2026-06-29 18:53:47 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-29 18:53:47 | INFO | util.auth_service | Login successful: admin1
+2026-06-29 18:54:10 | INFO | util.decorators | Admin verification before executing add_member
+2026-06-29 18:55:00 | INFO | util.db_connection | Database Connected Successfully
+2026-06-29 18:55:05 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-29 18:55:05 | INFO | util.auth_service | Login successful: admin1
+2026-06-29 18:55:37 | INFO | util.decorators | Admin verification before executing add_member
+2026-06-29 18:55:37 | INFO | dao.member_repository_impl | Member Added : diana
+2026-06-29 18:55:37 | INFO | service.member_service | Member Service - Member Added: diana
+2026-06-29 18:57:19 | INFO | util.db_connection | Database Connected Successfully
+2026-06-29 18:57:24 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-29 18:57:24 | INFO | util.auth_service | Login successful: admin1
+2026-06-29 18:59:07 | INFO | util.decorators | Admin verification before executing update_member
+2026-06-29 18:59:07 | INFO | dao.member_repository_impl | Member Updated : 11
+2026-06-29 18:59:07 | INFO | service.member_service | Member Service - Member Updated: 11
+2026-06-29 18:59:15 | INFO | util.decorators | Admin verification before executing delete_member
+2026-06-29 18:59:15 | INFO | dao.member_repository_impl | Member Deleted : 12
+2026-06-29 18:59:15 | INFO | service.member_service | Member Service - Member Deleted: 12
+2026-06-29 19:02:08 | INFO | util.decorators | Admin verification before executing issue_book
+2026-06-29 19:02:08 | INFO | dao.issue_repository_impl | Book Issued - Member ID: 11, Book ID: 5
+2026-06-29 19:02:08 | INFO | service.issue_service | Issue Service - Book Issued: 5
+2026-06-29 19:02:44 | INFO | util.decorators | Admin verification before executing return_book
+2026-06-29 19:02:44 | ERROR | dao.issue_repository_impl | Return Book Error : IssueNotFoundException: Issue Record ID 11 not found
+2026-06-29 19:02:44 | ERROR | controller.issue_controller | Return Book Error: IssueNotFoundException: Issue Record ID 11 not found
+2026-06-29 19:12:05 | INFO | util.generators | Generating overdue book records
+2026-06-29 19:12:05 | INFO | util.generators | Overdue Record Found: 5
+2026-06-29 19:20:27 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-06-29 19:20:27 | INFO | util.auth_service | User logged out: admin1
+2026-06-29 19:20:29 | INFO | util.db_connection | Database Connected Successfully
+2026-06-29 19:20:36 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-29 19:20:36 | INFO | util.auth_service | Login successful: admin1
+2026-06-29 19:21:23 | INFO | util.decorators | Admin verification before executing pay_fine
+2026-06-29 19:21:23 | INFO | dao.fine_repository_impl | Fine Paid - Fine ID: 1
+2026-06-29 19:21:23 | INFO | service.fine_service | Fine Service - Fine Paid: 1
+2026-06-29 19:21:48 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-06-29 19:21:48 | INFO | util.auth_service | User logged out: admin1
+2026-06-29 20:35:37 | INFO | util.db_connection | Database Connected Successfully
+2026-06-29 20:35:37 | INFO | util.jwt_util | Token generated for user: admin
+2026-06-29 20:35:37 | INFO | util.auth_service | Login successful: admin
+2026-06-29 20:35:37 | WARNING | util.auth_service | Login failed - username not found: invalid_user
+2026-06-29 20:35:37 | WARNING | util.auth_service | Login failed - incorrect password for: admin
+2026-06-29 20:35:37 | INFO | dao.book_repository_impl | Book Added : Clean Code
+2026-06-29 20:35:37 | INFO | dao.book_repository_impl | Book Updated : 1
+2026-06-29 20:35:37 | INFO | dao.book_repository_impl | Book Deleted : 1
+2026-06-29 20:35:37 | INFO | dao.fine_repository_impl | Fine Created - Issue ID: 1, Amount: 50
+2026-06-29 20:35:37 | INFO | dao.fine_repository_impl | Fine Paid - Fine ID: 1
+2026-06-29 20:35:37 | INFO | dao.issue_repository_impl | Book Issued - Member ID: 1, Book ID: 1
+2026-06-29 20:35:37 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 1
+2026-06-29 20:35:37 | INFO | util.jwt_util | Token generated for user: admin
+2026-06-29 20:35:37 | INFO | util.jwt_util | Token verified successfully
+2026-06-29 20:35:37 | INFO | util.jwt_util | Token generated for user: admin
+2026-06-29 20:35:37 | INFO | util.jwt_util | Token decoded for user: admin
+2026-06-29 20:35:37 | INFO | dao.member_repository_impl | Member Added : John Doe
+2026-06-29 20:35:37 | INFO | dao.member_repository_impl | Member Updated : 1
+2026-06-29 20:35:37 | INFO | dao.member_repository_impl | Member Deleted : 1
+2026-06-29 20:35:37 | INFO | dao.user_repository_impl | User Added: test_user
+2026-06-29 20:35:37 | INFO | dao.user_repository_impl | User Updated: 1
+2026-06-29 20:35:37 | INFO | dao.user_repository_impl | User Deleted: 1
+2026-06-30 08:39:19 | INFO | util.db_connection | Database Connected Successfully
+2026-06-30 08:39:19 | INFO | util.jwt_util | Token generated for user: admin
+2026-06-30 08:39:19 | INFO | util.auth_service | Login successful: admin
+2026-06-30 08:39:19 | WARNING | util.auth_service | Login failed - username not found: invalid_user
+2026-06-30 08:39:19 | WARNING | util.auth_service | Login failed - incorrect password for: admin
+2026-06-30 08:39:19 | INFO | dao.book_repository_impl | Book Added : Clean Code
+2026-06-30 08:39:19 | INFO | dao.book_repository_impl | Book Updated : 1
+2026-06-30 08:39:19 | INFO | dao.book_repository_impl | Book Deleted : 1
+2026-06-30 08:39:19 | INFO | dao.fine_repository_impl | Fine Created - Issue ID: 1, Amount: 50
+2026-06-30 08:39:19 | INFO | dao.fine_repository_impl | Fine Paid - Fine ID: 1
+2026-06-30 08:39:19 | INFO | dao.issue_repository_impl | Book Issued - Member ID: 1, Book ID: 1
+2026-06-30 08:39:19 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 1
+2026-06-30 08:39:19 | INFO | util.jwt_util | Token generated for user: admin
+2026-06-30 08:39:19 | INFO | util.jwt_util | Token verified successfully
+2026-06-30 08:39:19 | INFO | util.jwt_util | Token generated for user: admin
+2026-06-30 08:39:19 | INFO | util.jwt_util | Token decoded for user: admin
+2026-06-30 08:39:19 | INFO | dao.member_repository_impl | Member Added : John Doe
+2026-06-30 08:39:19 | INFO | dao.member_repository_impl | Member Updated : 1
+2026-06-30 08:39:19 | INFO | dao.member_repository_impl | Member Deleted : 1
+2026-06-30 08:39:19 | INFO | dao.user_repository_impl | User Added: test_user
+2026-06-30 08:39:19 | INFO | dao.user_repository_impl | User Updated: 1
+2026-06-30 08:39:19 | INFO | dao.user_repository_impl | User Deleted: 1
+2026-06-30 08:39:26 | INFO | util.db_connection | Database Connected Successfully
+2026-06-30 09:30:38 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-30 09:30:38 | INFO | util.auth_service | Login successful: admin1
+2026-06-30 09:30:40 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-06-30 09:30:40 | INFO | util.auth_service | User logged out: admin1
+2026-06-30 11:02:39 | INFO | util.db_connection | Database Connected Successfully
+2026-06-30 11:02:48 | INFO | util.jwt_util | Token generated for user: admin1
+2026-06-30 11:02:48 | INFO | util.auth_service | Login successful: admin1
+2026-06-30 11:03:26 | INFO | util.decorators | Admin verification before executing delete_user
+2026-06-30 11:03:26 | ERROR | controller.user_controller | Error Details: User ID 99 not found
+2026-06-30 11:04:06 | INFO | util.decorators | Admin verification before executing add_member
+2026-06-30 11:04:06 | INFO | dao.member_repository_impl | Member Added : Theo
+2026-06-30 11:04:06 | INFO | service.member_service | Member Service - Member Added: Theo
+2026-06-30 11:04:52 | INFO | util.decorators | Admin verification before executing update_member
+2026-06-30 11:04:52 | INFO | dao.member_repository_impl | Member Updated : 1
+2026-06-30 11:04:52 | INFO | service.member_service | Member Service - Member Updated: 1
+2026-06-30 11:05:41 | INFO | util.iterators | BookIterator created with 8 books
+2026-06-30 11:05:41 | INFO | util.iterators | BookIterator reached end of collection
+2026-06-30 11:06:24 | INFO | util.decorators | Admin verification before executing issue_book
+2026-06-30 11:06:24 | INFO | dao.issue_repository_impl | Book Issued - Member ID: 14, Book ID: 5
+2026-06-30 11:06:24 | INFO | service.issue_service | Issue Service - Book Issued: 5
+2026-06-30 11:07:59 | INFO | util.decorators | Admin verification before executing issue_book
+2026-06-30 11:07:59 | INFO | dao.issue_repository_impl | Book Issued - Member ID: 11, Book ID: 8
+2026-06-30 11:07:59 | INFO | service.issue_service | Issue Service - Book Issued: 8
+2026-06-30 11:08:08 | INFO | util.decorators | Admin verification before executing issue_book
+2026-06-30 11:08:08 | INFO | dao.issue_repository_impl | Book Issued - Member ID: 2, Book ID: 8
+2026-06-30 11:08:08 | INFO | service.issue_service | Issue Service - Book Issued: 8
+2026-06-30 11:08:25 | INFO | util.decorators | Admin verification before executing issue_book
+2026-06-30 11:08:26 | ERROR | controller.issue_controller | Error Details: Book 'Fluent Python' is currently unavailable
+2026-06-30 11:10:10 | ERROR | controller.fine_controller | Error Details: No valid fine found for Issue ID 99
+2026-06-30 11:10:38 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-06-30 11:10:38 | INFO | util.auth_service | User logged out: admin1
+2026-06-30 11:10:56 | INFO | util.db_connection | Database Connected Successfully
+2026-06-30 11:10:56 | INFO | util.jwt_util | Token generated for user: admin
+2026-06-30 11:10:56 | INFO | util.auth_service | Login successful: admin
+2026-06-30 11:10:56 | WARNING | util.auth_service | Login failed - username not found: invalid_user
+2026-06-30 11:10:56 | WARNING | util.auth_service | Login failed - incorrect password for: admin
+2026-06-30 11:10:56 | INFO | dao.book_repository_impl | Book Added : Clean Code
+2026-06-30 11:10:56 | INFO | dao.book_repository_impl | Book Updated : 1
+2026-06-30 11:10:56 | INFO | dao.book_repository_impl | Book Deleted : 1
+2026-06-30 11:10:56 | INFO | dao.fine_repository_impl | Fine Created - Issue ID: 1, Amount: 50
+2026-06-30 11:10:56 | INFO | dao.fine_repository_impl | Fine Paid - Fine ID: 1
+2026-06-30 11:10:56 | INFO | dao.issue_repository_impl | Book Issued - Member ID: 1, Book ID: 1
+2026-06-30 11:10:56 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 1
+2026-06-30 11:10:56 | INFO | util.jwt_util | Token generated for user: admin
+2026-06-30 11:10:56 | INFO | util.jwt_util | Token verified successfully
+2026-06-30 11:10:56 | INFO | util.jwt_util | Token generated for user: admin
+2026-06-30 11:10:56 | INFO | util.jwt_util | Token decoded for user: admin
+2026-06-30 11:10:56 | INFO | dao.member_repository_impl | Member Added : John Doe
+2026-06-30 11:10:56 | INFO | dao.member_repository_impl | Member Updated : 1
+2026-06-30 11:10:56 | INFO | dao.member_repository_impl | Member Deleted : 1
+2026-06-30 11:10:57 | INFO | dao.user_repository_impl | User Added: test_user
+2026-06-30 11:10:57 | INFO | dao.user_repository_impl | User Updated: 1
+2026-06-30 11:10:57 | INFO | dao.user_repository_impl | User Deleted: 1
+2026-07-09 21:56:23 | INFO | util.db_connection | Database Connected Successfully
+2026-07-09 21:56:23 | INFO | dao.book_repository_impl | Book Added | Title=Clean Code | ISBN=9780132350884
+2026-07-09 21:56:23 | INFO | dao.book_repository_impl | Book Updated | ID=1
+2026-07-09 21:56:23 | INFO | dao.book_repository_impl | Book Deleted | ID=1
+2026-07-09 21:56:23 | ERROR | dao.book_repository_impl | Add Book Error : Database Error
+2026-07-09 21:56:23 | ERROR | dao.book_repository_impl | Update Book Error : Database Error
+2026-07-09 21:56:23 | ERROR | dao.book_repository_impl | Delete Book Error : Database Error
+2026-07-09 22:21:44 | INFO | util.db_connection | Database Connected Successfully
+2026-07-09 22:21:56 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-09 22:21:56 | INFO | util.auth_service | Login successful: admin1
+2026-07-09 22:40:05 | INFO | util.db_connection | Database Connected Successfully
+2026-07-09 22:40:13 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-09 22:40:13 | INFO | util.auth_service | Login successful: admin1
+2026-07-09 22:49:02 | INFO | util.decorators | Admin verification before executing add_book
+2026-07-09 22:49:05 | INFO | util.iterators | BookIterator created with 8 books
+2026-07-09 22:49:05 | INFO | util.iterators | BookIterator reached end of collection
+2026-07-09 22:54:52 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-07-09 22:54:52 | INFO | util.auth_service | User logged out: admin1
+2026-07-09 22:54:56 | INFO | util.db_connection | Database Connected Successfully
+2026-07-09 22:55:03 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-09 22:55:03 | INFO | util.auth_service | Login successful: admin1
+2026-07-09 23:01:16 | INFO | util.db_connection | Database Connected Successfully
+2026-07-09 23:01:21 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-09 23:01:21 | INFO | util.auth_service | Login successful: admin1
+2026-07-09 23:16:08 | INFO | util.db_connection | Database Connected Successfully
+2026-07-09 23:16:16 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-09 23:16:16 | INFO | util.auth_service | Login successful: admin1
+2026-07-09 23:16:29 | INFO | util.decorators | Admin verification before executing add_book
+2026-07-09 23:20:41 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-07-09 23:20:41 | INFO | util.auth_service | User logged out: admin1
+2026-07-09 23:20:45 | INFO | util.db_connection | Database Connected Successfully
+2026-07-09 23:20:52 | WARNING | util.auth_service | Login failed - incorrect password for: admin1
+2026-07-09 23:21:02 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-09 23:21:02 | INFO | util.auth_service | Login successful: admin1
+2026-07-10 07:29:12 | INFO | util.db_connection | Database Connected Successfully
+2026-07-10 07:29:20 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-10 07:29:20 | INFO | util.auth_service | Login successful: admin1
+2026-07-10 07:29:25 | INFO | util.decorators | Admin verification before executing add_user
+2026-07-10 07:29:25 | INFO | dao.user_repository_impl | User Added: 
+2026-07-10 07:29:25 | INFO | service.user_service | User Service - User Added: 
+2026-07-10 07:29:33 | INFO | dao.user_repository_impl | All Users Retrieved Successfully
+2026-07-10 07:38:11 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-07-10 07:38:11 | INFO | util.auth_service | User logged out: admin1
+2026-07-10 07:38:15 | INFO | util.db_connection | Database Connected Successfully
+2026-07-10 07:38:22 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-10 07:38:22 | INFO | util.auth_service | Login successful: admin1
+2026-07-10 07:38:30 | INFO | util.decorators | Admin verification before executing add_user
+2026-07-10 07:52:20 | INFO | dao.user_repository_impl | All Users Retrieved Successfully
+2026-07-10 07:52:52 | INFO | util.decorators | Admin verification before executing update_user
+2026-07-10 07:53:03 | INFO | dao.user_repository_impl | All Users Retrieved Successfully
+2026-07-10 07:53:12 | INFO | util.decorators | Admin verification before executing delete_user
+2026-07-10 07:53:12 | INFO | dao.user_repository_impl | User Deleted: 10
+2026-07-10 07:53:12 | INFO | service.user_service | User Service - User Deleted: 10
+2026-07-10 07:53:19 | INFO | dao.user_repository_impl | All Users Retrieved Successfully
+2026-07-10 07:55:41 | INFO | util.decorators | Admin verification before executing add_member
+2026-07-10 07:55:41 | INFO | dao.member_repository_impl | Member Added : 
+2026-07-10 07:55:41 | INFO | service.member_service | Member Service - Member Added: 
+2026-07-10 08:08:02 | INFO | util.decorators | Admin verification before executing add_member
+2026-07-10 08:08:02 | ERROR | dao.member_repository_impl | Add Member Error : 1062 (23000): Duplicate entry '' for key 'members.email'
+2026-07-10 08:26:54 | INFO | util.decorators | Admin verification before executing add_user
+2026-07-10 08:27:15 | INFO | util.decorators | Admin verification before executing update_user
+2026-07-10 08:27:15 | INFO | dao.user_repository_impl | User Updated: 1
+2026-07-10 08:27:15 | INFO | service.user_service | User Service - User Updated: 1
+2026-07-10 08:31:49 | INFO | util.decorators | Admin verification before executing add_member
+2026-07-10 08:31:49 | ERROR | dao.member_repository_impl | Add Member Error : 1062 (23000): Duplicate entry '' for key 'members.email'
+2026-07-10 08:32:28 | INFO | util.decorators | Admin verification before executing add_member
+2026-07-10 08:32:28 | INFO | dao.member_repository_impl | Member Added : 
+2026-07-10 08:32:28 | INFO | service.member_service | Member Service - Member Added: 
+2026-07-10 08:36:14 | WARNING | util.jwt_util | Cannot decode - token expired: Signature has expired
+2026-07-10 08:36:14 | INFO | util.auth_service | User logged out: None
+2026-07-10 08:36:27 | INFO | util.db_connection | Database Connected Successfully
+2026-07-10 08:36:34 | WARNING | util.auth_service | Login failed - username not found: 
+2026-07-10 08:36:41 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-10 08:36:41 | INFO | util.auth_service | Login successful: admin1
+2026-07-10 08:37:14 | INFO | util.decorators | Admin verification before executing add_member
+2026-07-10 08:37:14 | WARNING | controller.member_controller | Member name must contain 2 to 50 alphabetic characters.
+Invalid email address.
+Phone number must contain exactly 10 digits.
+Address cannot be empty.
+2026-07-10 08:47:17 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-07-10 08:47:17 | INFO | util.auth_service | User logged out: admin1
+2026-07-10 08:47:23 | INFO | util.db_connection | Database Connected Successfully
+2026-07-10 08:47:28 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-10 08:47:28 | INFO | util.auth_service | Login successful: admin1
+2026-07-10 08:47:57 | INFO | util.decorators | Admin verification before executing add_member
+2026-07-10 08:47:57 | WARNING | controller.member_controller | Member name must contain 2 to 50 alphabetic characters.
+Invalid email address.
+Phone number must contain exactly 10 digits.
+Address cannot be empty.
+2026-07-10 08:51:23 | INFO | util.generators | Generating overdue book records
+2026-07-10 08:51:23 | INFO | util.generators | Overdue Record Found: 3
+2026-07-10 08:51:23 | INFO | util.generators | Overdue Record Found: 4
+2026-07-10 08:51:23 | INFO | util.generators | Overdue Record Found: 5
+2026-07-10 08:51:23 | INFO | util.generators | Overdue Record Found: 6
+2026-07-10 09:23:08 | INFO | util.decorators | Admin verification before executing return_book
+2026-07-10 09:23:08 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 1
+2026-07-10 09:23:08 | INFO | service.issue_service | Issue Service - Book Returned: 1
+2026-07-10 09:23:51 | ERROR | controller.fine_controller | Error Details: No valid fine found for Issue ID 6
+2026-07-10 10:12:37 | WARNING | util.jwt_util | Cannot decode - token expired: Signature has expired
+2026-07-10 10:12:37 | INFO | util.auth_service | User logged out: None
+2026-07-10 10:12:46 | INFO | util.db_connection | Database Connected Successfully
+2026-07-10 10:12:52 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-10 10:12:52 | INFO | util.auth_service | Login successful: admin1
+2026-07-10 10:13:25 | INFO | util.decorators | Admin verification before executing calculate_fine
+2026-07-10 10:13:25 | ERROR | controller.fine_controller | Error Details: No valid fine found for Issue ID 6
+2026-07-10 10:14:01 | INFO | util.decorators | Admin verification before executing return_book
+2026-07-10 10:14:01 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 6
+2026-07-10 10:14:01 | INFO | service.issue_service | Issue Service - Book Returned: 6
+2026-07-10 10:14:11 | INFO | util.decorators | Admin verification before executing calculate_fine
+2026-07-10 10:14:11 | ERROR | controller.fine_controller | Error Details: No valid fine found for Issue ID 5
+2026-07-10 10:35:32 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-07-10 10:35:32 | INFO | util.auth_service | User logged out: admin1
+2026-07-10 10:35:34 | INFO | util.db_connection | Database Connected Successfully
+2026-07-10 10:35:41 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-10 10:35:41 | INFO | util.auth_service | Login successful: admin1
+2026-07-10 10:36:23 | INFO | util.decorators | Admin verification before executing calculate_fine
+2026-07-10 11:15:51 | INFO | util.db_connection | Database Connected Successfully
+2026-07-10 11:15:56 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-10 11:15:56 | INFO | util.auth_service | Login successful: admin1
+2026-07-10 11:16:17 | INFO | util.decorators | Admin verification before executing calculate_fine
+2026-07-10 11:16:17 | ERROR | controller.fine_controller | Error Details: Book has not been returned yet.
+2026-07-10 11:16:35 | INFO | util.generators | Generating overdue book records
+2026-07-10 11:16:35 | INFO | util.generators | Overdue Record Found: 3
+2026-07-10 11:16:35 | INFO | util.generators | Overdue Record Found: 4
+2026-07-10 11:16:35 | INFO | util.generators | Overdue Record Found: 5
+2026-07-10 11:16:35 | INFO | util.generators | Overdue Record Found: 8
+2026-07-10 11:25:38 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-07-10 11:25:38 | INFO | util.auth_service | User logged out: admin1
+2026-07-10 11:25:40 | INFO | util.db_connection | Database Connected Successfully
+2026-07-10 11:25:47 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-10 11:25:47 | INFO | util.auth_service | Login successful: admin1
+2026-07-10 11:26:07 | INFO | util.decorators | Admin verification before executing return_book
+2026-07-10 11:26:07 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 5
+2026-07-10 11:26:07 | INFO | service.issue_service | Issue Service - Book Returned: 5
+2026-07-10 11:26:21 | INFO | util.decorators | Admin verification before executing calculate_fine
+2026-07-10 11:30:35 | INFO | util.db_connection | Database Connected Successfully
+2026-07-10 11:30:42 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-10 11:30:42 | INFO | util.auth_service | Login successful: admin1
+2026-07-10 11:30:47 | INFO | util.decorators | Admin verification before executing calculate_fine
+2026-07-10 11:30:47 | ERROR | controller.fine_controller | Error Details: Fine has already been generated.
+2026-07-10 11:32:04 | INFO | util.decorators | Admin verification before executing calculate_fine
+2026-07-10 11:32:04 | INFO | dao.fine_repository_impl | Fine Created - Issue ID 1
+2026-07-10 11:32:04 | INFO | service.fine_service | Fine calculated for Issue ID 1
+2026-07-10 11:57:27 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-07-10 11:57:27 | INFO | util.auth_service | User logged out: admin1
+2026-07-10 11:57:31 | INFO | util.db_connection | Database Connected Successfully
+2026-07-10 11:57:36 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-10 11:57:36 | INFO | util.auth_service | Login successful: admin1
+2026-07-10 11:58:26 | INFO | util.decorators | Admin verification before executing add_user
+2026-07-10 11:58:26 | ERROR | dao.user_repository_impl | Add User Error: 1062 (23000): Duplicate entry 'Siya ' for key 'users.username'
+2026-07-10 11:58:26 | ERROR | controller.user_controller | User Addition Error: 1062 (23000): Duplicate entry 'Siya ' for key 'users.username'
+2026-07-10 11:58:47 | INFO | dao.user_repository_impl | All Users Retrieved Successfully
+2026-07-10 12:23:59 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-07-10 12:23:59 | INFO | util.auth_service | User logged out: admin1
+2026-07-10 12:24:01 | INFO | util.db_connection | Database Connected Successfully
+2026-07-10 12:24:08 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-10 12:24:08 | INFO | util.auth_service | Login successful: admin1
+2026-07-10 12:24:26 | INFO | util.decorators | Admin verification before executing add_user
+2026-07-10 12:25:10 | INFO | dao.user_repository_impl | All Users Retrieved Successfully
+2026-07-10 12:25:49 | INFO | util.decorators | Admin verification before executing update_user
+2026-07-10 12:25:49 | INFO | dao.user_repository_impl | User Updated: 8
+2026-07-10 12:25:49 | INFO | service.user_service | User Service - User Updated: 8
+2026-07-10 12:29:44 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-07-10 12:29:44 | INFO | util.auth_service | User logged out: admin1
+2026-07-10 12:29:46 | INFO | util.db_connection | Database Connected Successfully
+2026-07-10 12:30:07 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-10 12:30:07 | INFO | util.auth_service | Login successful: admin1
+2026-07-10 12:30:21 | INFO | util.decorators | Admin verification before executing add_user
+2026-07-10 12:30:21 | INFO | dao.user_repository_impl | User Added: theo
+2026-07-10 12:30:21 | INFO | service.user_service | User Service - User Added: theo
+2026-07-10 12:30:27 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-07-10 12:30:27 | INFO | util.auth_service | User logged out: admin1
+2026-07-10 12:30:29 | INFO | util.db_connection | Database Connected Successfully
+2026-07-10 12:30:35 | INFO | util.jwt_util | Token generated for user: theo
+2026-07-10 12:30:35 | INFO | util.auth_service | Login successful: theo
+2026-07-10 12:30:52 | INFO | util.decorators | Admin verification before executing add_user
+2026-07-10 12:30:52 | INFO | dao.user_repository_impl | User Added: vinay
+2026-07-10 12:30:52 | INFO | service.user_service | User Service - User Added: vinay
+2026-07-10 17:22:11 | INFO | util.db_connection | Database Connected Successfully
+2026-07-10 17:22:18 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-10 17:22:18 | INFO | util.auth_service | Login successful: admin1
+2026-07-10 17:22:32 | INFO | util.decorators | Admin verification before executing add_member
+2026-07-10 17:30:58 | INFO | util.decorators | Admin verification before executing add_member
+2026-07-10 17:31:42 | INFO | util.decorators | Admin verification before executing delete_member
+2026-07-10 17:31:42 | INFO | dao.member_repository_impl | Member Deleted : 15
+2026-07-10 17:31:42 | INFO | service.member_service | Member Service - Member Deleted: 15
+2026-07-10 17:34:00 | INFO | util.decorators | Admin verification before executing delete_member
+2026-07-10 17:34:00 | INFO | dao.member_repository_impl | Member Deleted : 18
+2026-07-10 17:34:00 | INFO | service.member_service | Member Service - Member Deleted: 18
+2026-07-10 19:23:53 | WARNING | util.jwt_util | Cannot decode - token expired: Signature has expired
+2026-07-10 19:23:53 | INFO | util.auth_service | User logged out: None
+2026-07-10 19:23:55 | INFO | util.db_connection | Database Connected Successfully
+2026-07-10 19:24:12 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-10 19:24:12 | INFO | util.auth_service | Login successful: admin1
+2026-07-10 19:25:10 | INFO | util.decorators | Admin verification before executing add_member
+2026-07-10 19:25:10 | INFO | dao.user_repository_impl | User Added: Raj
+2026-07-10 19:25:10 | INFO | dao.member_repository_impl | Member Added : rajesh
+2026-07-10 19:25:10 | INFO | service.member_service | Member Service - Member Added: rajesh
+2026-07-10 19:25:19 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-07-10 19:25:19 | INFO | util.auth_service | User logged out: admin1
+2026-07-10 19:25:21 | INFO | util.db_connection | Database Connected Successfully
+2026-07-10 19:25:30 | INFO | util.jwt_util | Token generated for user: Raj
+2026-07-10 19:25:30 | INFO | util.auth_service | Login successful: Raj
+2026-07-10 19:25:37 | INFO | util.decorators | Admin verification before executing add_user
+2026-07-10 19:27:47 | INFO | util.decorators | Admin verification before executing update_member
+2026-07-10 19:27:47 | INFO | dao.member_repository_impl | Member Updated : 19
+2026-07-10 19:27:47 | INFO | service.member_service | Member Service - Member Updated: 19
+2026-07-10 19:27:53 | INFO | dao.member_repository_impl | All Members Retrieved Successfully
+2026-07-10 19:31:52 | INFO | util.jwt_util | Token decoded for user: Raj
+2026-07-10 19:31:52 | INFO | util.auth_service | User logged out: Raj
+2026-07-10 19:31:54 | INFO | util.db_connection | Database Connected Successfully
+2026-07-10 19:32:06 | INFO | util.jwt_util | Token generated for user: Raj
+2026-07-10 19:32:06 | INFO | util.auth_service | Login successful: Raj
+2026-07-10 19:32:42 | INFO | util.decorators | Admin verification before executing update_member
+2026-07-10 19:33:37 | INFO | util.decorators | Admin verification before executing update_member
+2026-07-10 20:24:18 | WARNING | util.jwt_util | Cannot decode - token expired: Signature has expired
+2026-07-10 20:24:18 | INFO | util.auth_service | User logged out: None
+2026-07-10 20:24:26 | INFO | util.db_connection | Database Connected Successfully
+2026-07-10 20:24:55 | ERROR | util.auth_service | Login error: generate_token() missing 1 required positional argument: 'role'
+2026-07-10 20:36:32 | WARNING | util.auth_service | Login failed - incorrect password for: raj
+2026-07-10 20:36:37 | INFO | util.db_connection | Database Connected Successfully
+2026-07-10 20:36:44 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-10 20:36:44 | INFO | util.session | Session started for admin1 (admin)
+2026-07-10 20:36:44 | INFO | util.auth_service | Login successful: admin1
+2026-07-10 20:36:56 | INFO | util.decorators | Admin 'admin1' executed add_user
+2026-07-10 20:37:23 | INFO | util.session | Session ended for admin1
+2026-07-10 20:37:23 | INFO | util.auth_service | User logged out: admin1
+2026-07-10 20:37:35 | INFO | util.db_connection | Database Connected Successfully
+2026-07-10 20:37:41 | INFO | util.jwt_util | Token generated for user: Raj
+2026-07-10 20:37:41 | INFO | util.session | Session started for Raj (member)
+2026-07-10 20:37:41 | INFO | util.auth_service | Login successful: Raj
+2026-07-10 20:37:47 | WARNING | util.decorators | Raj attempted to access add_user without Admin permission.
+2026-07-10 22:02:11 | INFO | util.session | Session ended for Raj
+2026-07-10 22:02:11 | INFO | util.auth_service | User logged out: Raj
+2026-07-10 22:02:13 | INFO | util.db_connection | Database Connected Successfully
+2026-07-10 22:02:20 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-10 22:02:20 | INFO | util.session | Session started for admin1 (admin)
+2026-07-10 22:02:20 | INFO | util.auth_service | Login successful: admin1
+2026-07-10 22:02:28 | INFO | util.decorators | Admin 'admin1' executed get_all_users
+2026-07-10 22:02:28 | INFO | dao.user_repository_impl | All Users Retrieved Successfully
+2026-07-10 22:02:56 | INFO | util.decorators | Admin 'admin1' executed add_user
+2026-07-10 22:02:56 | INFO | dao.user_repository_impl | User Added: eva
+2026-07-10 22:02:56 | INFO | service.user_service | User Service - User Added: eva
+2026-07-10 22:03:17 | INFO | util.decorators | Admin 'admin1' executed get_all_members
+2026-07-10 22:03:17 | INFO | dao.member_repository_impl | All Members Retrieved Successfully
+2026-07-10 22:05:43 | INFO | util.session | Session ended for admin1
+2026-07-10 22:05:43 | INFO | util.auth_service | User logged out: admin1
+2026-07-10 22:08:03 | INFO | util.db_connection | Database Connected Successfully
+2026-07-10 22:08:08 | INFO | util.jwt_util | Token generated for user: eva
+2026-07-10 22:08:08 | INFO | util.session | Session started for eva (member)
+2026-07-10 22:08:08 | INFO | util.auth_service | Login successful: eva
+2026-07-10 22:38:29 | INFO | util.session | Session ended for eva
+2026-07-10 22:38:29 | INFO | util.auth_service | User logged out: eva
+2026-07-10 22:38:35 | INFO | util.db_connection | Database Connected Successfully
+2026-07-10 22:38:42 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-10 22:38:42 | INFO | util.session | Session started for admin1 (admin)
+2026-07-10 22:38:42 | INFO | util.auth_service | Login successful: admin1
+2026-07-10 22:39:25 | INFO | util.decorators | Admin 'admin1' executed add_member
+2026-07-10 22:39:53 | INFO | util.decorators | Admin 'admin1' executed add_member
+2026-07-10 22:39:53 | INFO | dao.user_repository_impl | User Added: eva1
+2026-07-10 22:39:53 | INFO | dao.member_repository_impl | Member Added : Eva John
+2026-07-10 22:39:53 | INFO | service.member_service | Member Service - Member Added: Eva John
+2026-07-10 22:39:56 | INFO | util.decorators | Admin 'admin1' executed get_all_members
+2026-07-10 22:39:56 | INFO | dao.member_repository_impl | All Members Retrieved Successfully
+2026-07-10 22:46:24 | INFO | util.session | Session ended for admin1
+2026-07-10 22:46:24 | INFO | util.auth_service | User logged out: admin1
+2026-07-10 22:55:57 | INFO | util.db_connection | Database Connected Successfully
+2026-07-10 22:56:37 | INFO | util.jwt_util | Token generated for user: Raj
+2026-07-10 22:56:37 | INFO | util.session | Session started for Raj (member)
+2026-07-10 22:56:37 | INFO | util.auth_service | Login successful: Raj
+2026-07-10 22:56:50 | INFO | util.decorators | Member 'Raj' executed view_my_profile
+2026-07-10 22:59:55 | INFO | util.session | Session ended for Raj
+2026-07-10 22:59:55 | INFO | util.auth_service | User logged out: Raj
+2026-07-10 22:59:58 | INFO | util.db_connection | Database Connected Successfully
+2026-07-10 23:00:02 | INFO | util.jwt_util | Token generated for user: Raj
+2026-07-10 23:00:02 | INFO | util.session | Session started for Raj (member)
+2026-07-10 23:00:02 | INFO | util.auth_service | Login successful: Raj
+2026-07-10 23:00:07 | INFO | util.decorators | Member 'Raj' executed view_my_profile
+2026-07-10 23:10:31 | INFO | util.session | Session ended for Raj
+2026-07-10 23:10:31 | INFO | util.auth_service | User logged out: Raj
+2026-07-10 23:10:36 | INFO | util.db_connection | Database Connected Successfully
+2026-07-10 23:10:57 | INFO | util.jwt_util | Token generated for user: Raj
+2026-07-10 23:10:57 | INFO | util.session | Session started for Raj (member)
+2026-07-10 23:10:57 | INFO | util.auth_service | Login successful: Raj
+2026-07-10 23:11:02 | INFO | util.decorators | Member 'Raj' executed view_my_borrowed_books
+2026-07-10 23:20:39 | INFO | util.session | Session ended for Raj
+2026-07-10 23:20:39 | INFO | util.auth_service | User logged out: Raj
+2026-07-10 23:20:51 | INFO | util.db_connection | Database Connected Successfully
+2026-07-10 23:20:56 | INFO | util.jwt_util | Token generated for user: theo
+2026-07-10 23:20:56 | INFO | util.session | Session started for theo (librarian)
+2026-07-10 23:20:56 | INFO | util.auth_service | Login successful: theo
+2026-07-10 23:21:36 | INFO | util.decorators | Librarian 'theo' executed issue_book
+2026-07-10 23:21:36 | INFO | dao.issue_repository_impl | Book Issued - Member ID: 19, Book ID: 7
+2026-07-10 23:21:36 | INFO | service.issue_service | Issue Service - Book Issued: 7
+2026-07-10 23:21:59 | INFO | util.decorators | Librarian 'theo' executed issue_book
+2026-07-10 23:21:59 | INFO | dao.issue_repository_impl | Book Issued - Member ID: 19, Book ID: 5
+2026-07-10 23:21:59 | INFO | service.issue_service | Issue Service - Book Issued: 5
+2026-07-10 23:22:06 | INFO | util.decorators | Librarian 'theo' executed get_all_issued_books
+2026-07-10 23:22:39 | INFO | util.session | Session ended for theo
+2026-07-10 23:22:39 | INFO | util.auth_service | User logged out: theo
+2026-07-10 23:22:43 | INFO | util.db_connection | Database Connected Successfully
+2026-07-10 23:22:49 | INFO | util.jwt_util | Token generated for user: Raj
+2026-07-10 23:22:49 | INFO | util.session | Session started for Raj (member)
+2026-07-10 23:22:49 | INFO | util.auth_service | Login successful: Raj
+2026-07-10 23:22:52 | INFO | util.decorators | Member 'Raj' executed view_my_borrowed_books
+2026-07-10 23:23:14 | INFO | util.decorators | Member 'Raj' executed view_my_profile
+2026-07-10 23:23:22 | INFO | util.session | Session ended for Raj
+2026-07-10 23:23:22 | INFO | util.auth_service | User logged out: Raj
+2026-07-10 23:23:24 | INFO | util.db_connection | Database Connected Successfully
+2026-07-10 23:23:33 | INFO | util.jwt_util | Token generated for user: theo
+2026-07-10 23:23:33 | INFO | util.session | Session started for theo (librarian)
+2026-07-10 23:23:33 | INFO | util.auth_service | Login successful: theo
+2026-07-10 23:23:45 | INFO | util.decorators | Librarian 'theo' executed get_member_by_id
+2026-07-10 23:23:54 | INFO | util.decorators | Librarian 'theo' executed update_member
+2026-07-10 23:23:54 | INFO | dao.member_repository_impl | Member Updated : 19
+2026-07-10 23:23:54 | INFO | service.member_service | Member Service - Member Updated: 19
+2026-07-10 23:23:57 | INFO | util.decorators | Librarian 'theo' executed get_all_members
+2026-07-10 23:23:57 | INFO | dao.member_repository_impl | All Members Retrieved Successfully
+2026-07-10 23:28:38 | INFO | util.decorators | Librarian 'theo' executed calculate_fine
+2026-07-10 23:28:38 | INFO | dao.fine_repository_impl | Fine Created - Issue ID 2
+2026-07-10 23:28:38 | INFO | service.fine_service | Fine calculated for Issue ID 2
+2026-07-10 23:29:13 | INFO | util.decorators | Librarian 'theo' executed get_fine_by_member
+2026-07-10 23:29:35 | INFO | util.decorators | Librarian 'theo' executed get_all_issued_books
+2026-07-10 23:29:39 | INFO | util.decorators | Librarian 'theo' executed get_overdue_records
+2026-07-10 23:29:39 | INFO | util.generators | Generating overdue book records
+2026-07-10 23:29:39 | INFO | util.generators | Overdue Record Found: 3
+2026-07-10 23:29:39 | INFO | util.generators | Overdue Record Found: 4
+2026-07-10 23:29:39 | INFO | util.generators | Overdue Record Found: 8
+2026-07-11 08:48:50 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 08:49:50 | INFO | util.jwt_util | Token generated for user: eva
+2026-07-11 08:49:50 | INFO | util.session | Session started for eva (member)
+2026-07-11 08:49:50 | INFO | util.auth_service | Login successful: eva
+2026-07-11 08:49:57 | INFO | util.decorators | Member 'eva' executed view_my_fine
+2026-07-11 08:51:57 | INFO | util.session | Session ended for eva
+2026-07-11 08:51:57 | INFO | util.auth_service | User logged out: eva
+2026-07-11 08:52:00 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 08:52:08 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-11 08:52:08 | INFO | util.session | Session started for admin1 (admin)
+2026-07-11 08:52:08 | INFO | util.auth_service | Login successful: admin1
+2026-07-11 08:53:01 | INFO | util.decorators | Admin 'admin1' executed add_member
+2026-07-11 08:53:01 | INFO | dao.user_repository_impl | User Added: diana
+2026-07-11 08:53:01 | INFO | dao.member_repository_impl | Member Added : Diana Roger
+2026-07-11 08:53:01 | INFO | service.member_service | Member Service - Member Added: Diana Roger
+2026-07-11 08:53:12 | INFO | util.decorators | Admin 'admin1' executed get_member_by_id
+2026-07-11 08:53:20 | INFO | util.decorators | Admin 'admin1' executed get_all_members
+2026-07-11 08:53:20 | INFO | dao.member_repository_impl | All Members Retrieved Successfully
+2026-07-11 08:53:30 | INFO | util.decorators | Admin 'admin1' executed get_all_users
+2026-07-11 08:53:30 | INFO | dao.user_repository_impl | All Users Retrieved Successfully
+2026-07-11 08:56:56 | INFO | util.decorators | Admin 'admin1' executed delete_user
+2026-07-11 08:56:56 | INFO | dao.user_repository_impl | User Deleted: 15
+2026-07-11 08:56:56 | INFO | service.user_service | User Service - User Deleted: 15
+2026-07-11 08:57:48 | INFO | util.session | Session ended for admin1
+2026-07-11 08:57:48 | INFO | util.auth_service | User logged out: admin1
+2026-07-11 08:57:51 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 08:57:58 | INFO | util.jwt_util | Token generated for user: Raj
+2026-07-11 08:57:58 | INFO | util.session | Session started for Raj (member)
+2026-07-11 08:57:58 | INFO | util.auth_service | Login successful: Raj
+2026-07-11 08:58:08 | INFO | util.session | Session ended for Raj
+2026-07-11 08:58:08 | INFO | util.auth_service | User logged out: Raj
+2026-07-11 08:58:10 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 08:58:16 | INFO | util.jwt_util | Token generated for user: theo
+2026-07-11 08:58:16 | INFO | util.session | Session started for theo (librarian)
+2026-07-11 08:58:16 | INFO | util.auth_service | Login successful: theo
+2026-07-11 08:58:54 | INFO | util.decorators | Librarian 'theo' executed update_book
+2026-07-11 09:04:06 | INFO | util.session | Session ended for theo
+2026-07-11 09:04:06 | INFO | util.auth_service | User logged out: theo
+2026-07-11 09:04:08 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 09:04:16 | INFO | util.jwt_util | Token generated for user: theo
+2026-07-11 09:04:16 | INFO | util.session | Session started for theo (librarian)
+2026-07-11 09:04:16 | INFO | util.auth_service | Login successful: theo
+2026-07-11 09:04:37 | INFO | util.decorators | Librarian 'theo' executed update_book
+2026-07-11 09:04:37 | INFO | dao.book_repository_impl | Book Updated | ID=8
+2026-07-11 09:04:37 | INFO | service.book_service | Book Updated | ID=8 | Title=Fluent Python
+2026-07-11 09:05:00 | INFO | util.session | Session ended for theo
+2026-07-11 09:05:00 | INFO | util.auth_service | User logged out: theo
+2026-07-11 10:58:50 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 10:59:08 | INFO | util.jwt_util | Token generated for user: arjun
+2026-07-11 10:59:08 | INFO | util.session | Session started for arjun (member)
+2026-07-11 10:59:08 | INFO | util.auth_service | Login successful: arjun
+2026-07-11 10:59:12 | INFO | util.decorators | Member 'arjun' executed view_my_profile
+2026-07-11 10:59:51 | INFO | util.decorators | Member 'arjun' executed view_my_profile
+2026-07-11 10:59:57 | INFO | util.session | Session ended for arjun
+2026-07-11 10:59:57 | INFO | util.auth_service | User logged out: arjun
+2026-07-11 10:59:59 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 11:00:03 | INFO | util.jwt_util | Token generated for user: arjun
+2026-07-11 11:00:03 | INFO | util.session | Session started for arjun (member)
+2026-07-11 11:00:03 | INFO | util.auth_service | Login successful: arjun
+2026-07-11 11:00:05 | INFO | util.decorators | Member 'arjun' executed view_my_profile
+2026-07-11 11:00:16 | INFO | util.decorators | Member 'arjun' executed view_my_borrowed_books
+2026-07-11 11:00:32 | INFO | util.decorators | Member 'arjun' executed view_my_fine
+2026-07-11 11:00:53 | INFO | util.session | Session ended for arjun
+2026-07-11 11:00:53 | INFO | util.auth_service | User logged out: arjun
+2026-07-11 11:00:58 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 11:01:05 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-11 11:01:05 | INFO | util.session | Session started for admin1 (admin)
+2026-07-11 11:01:05 | INFO | util.auth_service | Login successful: admin1
+2026-07-11 11:01:13 | INFO | util.decorators | Admin 'admin1' executed get_member_by_id
+2026-07-11 11:01:25 | INFO | util.decorators | Admin 'admin1' executed update_member
+2026-07-11 11:01:25 | INFO | dao.member_repository_impl | Member Updated : 1
+2026-07-11 11:01:25 | INFO | service.member_service | Member Service - Member Updated: 1
+2026-07-11 11:01:28 | INFO | util.decorators | Admin 'admin1' executed get_all_members
+2026-07-11 11:01:28 | INFO | dao.member_repository_impl | All Members Retrieved Successfully
+2026-07-11 12:03:48 | INFO | util.session | Session ended for admin1
+2026-07-11 12:03:48 | INFO | util.auth_service | User logged out: admin1
+2026-07-11 12:03:49 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 12:03:53 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-11 12:03:53 | INFO | util.session | Session started for admin1 (admin)
+2026-07-11 12:03:53 | INFO | util.auth_service | Login successful: admin1
+2026-07-11 12:04:13 | INFO | util.decorators | Admin 'admin1' executed calculate_fine
+2026-07-11 12:04:13 | ERROR | controller.fine_controller | Error Details: Fine has already been generated.
+2026-07-11 12:21:54 | INFO | util.decorators | Admin 'admin1' executed calculate_fine
+2026-07-11 12:21:54 | ERROR | controller.fine_controller | Error Details: Fine has already been generated.
+2026-07-11 12:22:02 | INFO | util.session | Session ended for admin1
+2026-07-11 12:22:02 | INFO | util.auth_service | User logged out: admin1
+2026-07-11 12:22:34 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 12:22:48 | WARNING | util.auth_service | Login failed - incorrect password for: theo
+2026-07-11 12:23:04 | INFO | util.jwt_util | Token generated for user: theo
+2026-07-11 12:23:04 | INFO | util.session | Session started for theo (librarian)
+2026-07-11 12:23:04 | INFO | util.auth_service | Login successful: theo
+2026-07-11 12:23:11 | INFO | util.decorators | Librarian 'theo' executed calculate_fine
+2026-07-11 12:23:11 | WARNING | controller.fine_controller | Error Details: Fine has already been generated.
+2026-07-11 12:30:28 | INFO | util.session | Session ended for theo
+2026-07-11 12:30:28 | INFO | util.auth_service | User logged out: theo
+2026-07-11 12:30:30 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 12:30:35 | INFO | util.jwt_util | Token generated for user: theo
+2026-07-11 12:30:35 | INFO | util.session | Session started for theo (librarian)
+2026-07-11 12:30:35 | INFO | util.auth_service | Login successful: theo
+2026-07-11 12:30:40 | INFO | util.decorators | Librarian 'theo' executed calculate_fine
+2026-07-11 12:30:40 | WARNING | controller.fine_controller | Error Details: Fine has already been generated.
+2026-07-11 12:40:30 | INFO | util.session | Session ended for theo
+2026-07-11 12:40:30 | INFO | util.auth_service | User logged out: theo
+2026-07-11 12:40:32 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 12:40:37 | INFO | util.jwt_util | Token generated for user: theo
+2026-07-11 12:40:37 | INFO | util.session | Session started for theo (librarian)
+2026-07-11 12:40:37 | INFO | util.auth_service | Login successful: theo
+2026-07-11 12:40:51 | INFO | util.decorators | Librarian 'theo' executed calculate_fine
+2026-07-11 12:40:51 | WARNING | controller.fine_controller | Error Details: Fine has already been generated.
+2026-07-11 12:57:05 | INFO | util.session | Session ended for theo
+2026-07-11 12:57:05 | INFO | util.auth_service | User logged out: theo
+2026-07-11 12:57:06 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 12:57:15 | INFO | util.jwt_util | Token generated for user: theo
+2026-07-11 12:57:15 | INFO | util.session | Session started for theo (librarian)
+2026-07-11 12:57:15 | INFO | util.auth_service | Login successful: theo
+2026-07-11 12:57:18 | INFO | util.decorators | Librarian 'theo' executed calculate_fine
+2026-07-11 12:57:18 | WARNING | controller.fine_controller | Error Details: Fine has already been generated.
+2026-07-11 12:58:31 | INFO | util.session | Session ended for theo
+2026-07-11 12:58:31 | INFO | util.auth_service | User logged out: theo
+2026-07-11 12:58:33 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 12:58:40 | WARNING | util.auth_service | Login failed - username not found: theo123
+2026-07-11 12:58:49 | INFO | util.jwt_util | Token generated for user: theo
+2026-07-11 12:58:49 | INFO | util.session | Session started for theo (librarian)
+2026-07-11 12:58:49 | INFO | util.auth_service | Login successful: theo
+2026-07-11 12:59:36 | INFO | util.session | Session ended for theo
+2026-07-11 12:59:36 | INFO | util.auth_service | User logged out: theo
+2026-07-11 13:01:29 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 13:01:39 | WARNING | util.auth_service | Login failed - incorrect password for: theo
+2026-07-11 13:03:07 | INFO | util.jwt_util | Token generated for user: theo
+2026-07-11 13:03:07 | INFO | util.session | Session started for theo (librarian)
+2026-07-11 13:03:07 | INFO | util.auth_service | Login successful: theo
+2026-07-11 13:03:09 | INFO | util.session | Session ended for theo
+2026-07-11 13:03:09 | INFO | util.auth_service | User logged out: theo
+2026-07-11 13:06:29 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 13:06:38 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-11 13:06:38 | INFO | util.session | Session started for admin1 (admin)
+2026-07-11 13:06:38 | INFO | util.auth_service | Login successful: admin1
+2026-07-11 13:06:49 | INFO | util.decorators | Admin 'admin1' executed get_user_by_id
+2026-07-11 13:06:49 | ERROR | controller.user_controller | Error Details: User ID 99 not found
+2026-07-11 13:07:03 | INFO | util.decorators | Admin 'admin1' executed get_user_by_username
+2026-07-11 13:07:03 | ERROR | controller.user_controller | Error Details: Username 'hii' not found
+2026-07-11 13:07:15 | INFO | util.decorators | Admin 'admin1' executed get_all_users
+2026-07-11 13:07:15 | INFO | dao.user_repository_impl | All Users Retrieved Successfully
+2026-07-11 13:07:31 | INFO | util.decorators | Admin 'admin1' executed get_member_by_id
+2026-07-11 13:07:47 | INFO | util.session | Session ended for admin1
+2026-07-11 13:07:47 | INFO | util.auth_service | User logged out: admin1
+2026-07-11 13:08:22 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 13:08:22 | INFO | util.jwt_util | Token generated for user: admin
+2026-07-11 13:08:22 | INFO | util.session | Session started for admin (admin)
+2026-07-11 13:08:22 | INFO | util.auth_service | Login successful: admin
+2026-07-11 13:08:22 | WARNING | util.auth_service | Login failed - username not found: invalid_user
+2026-07-11 13:08:22 | WARNING | util.auth_service | Login failed - incorrect password for: admin
+2026-07-11 13:08:22 | INFO | dao.book_repository_impl | Book Added | Title=Clean Code | ISBN=9780132350884
+2026-07-11 13:08:22 | INFO | dao.book_repository_impl | Book Updated | ID=1
+2026-07-11 13:08:22 | INFO | dao.book_repository_impl | Book Deleted | ID=1
+2026-07-11 13:08:22 | ERROR | dao.book_repository_impl | Add Book Error : Database Error
+2026-07-11 13:08:22 | ERROR | dao.book_repository_impl | Update Book Error : Database Error
+2026-07-11 13:08:22 | ERROR | dao.book_repository_impl | Delete Book Error : Database Error
+2026-07-11 13:08:22 | INFO | dao.fine_repository_impl | Fine Paid 1
+2026-07-11 13:08:22 | INFO | dao.issue_repository_impl | Book Issued - Member ID: 1, Book ID: 1
+2026-07-11 13:08:22 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 1
+2026-07-11 13:08:22 | INFO | dao.member_repository_impl | Member Added : John Doe
+2026-07-11 13:08:22 | ERROR | dao.member_repository_impl | Get Member Error : tuple index out of range
+2026-07-11 13:08:22 | INFO | dao.member_repository_impl | Member Updated : 1
+2026-07-11 13:08:22 | INFO | dao.member_repository_impl | Member Deleted : 1
+2026-07-11 13:08:22 | INFO | dao.user_repository_impl | User Added: test_user
+2026-07-11 13:08:22 | INFO | dao.user_repository_impl | User Updated: 1
+2026-07-11 13:08:22 | INFO | dao.user_repository_impl | User Deleted: 1
+2026-07-11 13:16:01 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 13:16:01 | INFO | dao.member_repository_impl | Member Added : John Doe
+2026-07-11 13:16:01 | INFO | dao.member_repository_impl | Member Updated : 1
+2026-07-11 13:16:01 | INFO | dao.member_repository_impl | Member Deleted : 1
+2026-07-11 13:24:58 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-11 13:24:58 | INFO | util.jwt_util | Token verified successfully
+2026-07-11 13:24:58 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-11 13:24:58 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-07-11 13:31:52 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 13:31:52 | INFO | service.fine_service | Fine calculated for Issue ID 1
+2026-07-11 13:31:52 | INFO | dao.fine_repository_impl | Fine Paid 1
+2026-07-11 13:31:59 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 13:31:59 | INFO | util.jwt_util | Token generated for user: admin
+2026-07-11 13:31:59 | INFO | util.session | Session started for admin (admin)
+2026-07-11 13:31:59 | INFO | util.auth_service | Login successful: admin
+2026-07-11 13:31:59 | WARNING | util.auth_service | Login failed - username not found: invalid_user
+2026-07-11 13:31:59 | WARNING | util.auth_service | Login failed - incorrect password for: admin
+2026-07-11 13:31:59 | INFO | dao.book_repository_impl | Book Added | Title=Clean Code | ISBN=9780132350884
+2026-07-11 13:31:59 | INFO | dao.book_repository_impl | Book Updated | ID=1
+2026-07-11 13:31:59 | INFO | dao.book_repository_impl | Book Deleted | ID=1
+2026-07-11 13:31:59 | ERROR | dao.book_repository_impl | Add Book Error : Database Error
+2026-07-11 13:31:59 | ERROR | dao.book_repository_impl | Update Book Error : Database Error
+2026-07-11 13:31:59 | ERROR | dao.book_repository_impl | Delete Book Error : Database Error
+2026-07-11 13:31:59 | INFO | service.fine_service | Fine calculated for Issue ID 1
+2026-07-11 13:31:59 | INFO | dao.fine_repository_impl | Fine Paid 1
+2026-07-11 13:31:59 | INFO | dao.issue_repository_impl | Book Issued - Member ID: 1, Book ID: 1
+2026-07-11 13:31:59 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 1
+2026-07-11 13:31:59 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-11 13:31:59 | INFO | util.jwt_util | Token verified successfully
+2026-07-11 13:31:59 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-11 13:31:59 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-07-11 13:31:59 | INFO | dao.member_repository_impl | Member Added : John Doe
+2026-07-11 13:31:59 | INFO | dao.member_repository_impl | Member Updated : 1
+2026-07-11 13:31:59 | INFO | dao.member_repository_impl | Member Deleted : 1
+2026-07-11 13:31:59 | INFO | dao.user_repository_impl | User Added: test_user
+2026-07-11 13:31:59 | INFO | dao.user_repository_impl | User Updated: 1
+2026-07-11 13:31:59 | INFO | dao.user_repository_impl | User Deleted: 1
+2026-07-11 14:00:14 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 14:00:14 | INFO | util.jwt_util | Token generated for user: admin
+2026-07-11 14:00:14 | INFO | util.session | Session started for admin (admin)
+2026-07-11 14:00:14 | INFO | util.auth_service | Login successful: admin
+2026-07-11 14:00:14 | WARNING | util.auth_service | Login failed - username not found: invalid_user
+2026-07-11 14:00:14 | WARNING | util.auth_service | Login failed - incorrect password for: admin
+2026-07-11 14:00:14 | INFO | dao.book_repository_impl | Book Added | Title=Clean Code | ISBN=9780132350884
+2026-07-11 14:00:14 | INFO | dao.book_repository_impl | Book Updated | ID=1
+2026-07-11 14:00:14 | INFO | dao.book_repository_impl | Book Deleted | ID=1
+2026-07-11 14:00:14 | ERROR | dao.book_repository_impl | Add Book Error : Database Error
+2026-07-11 14:00:14 | ERROR | dao.book_repository_impl | Update Book Error : Database Error
+2026-07-11 14:00:14 | ERROR | dao.book_repository_impl | Delete Book Error : Database Error
+2026-07-11 14:00:14 | INFO | service.fine_service | Fine calculated for Issue ID 1
+2026-07-11 14:00:14 | INFO | dao.fine_repository_impl | Fine Paid 1
+2026-07-11 14:00:14 | INFO | dao.issue_repository_impl | Book Issued - Member ID: 1, Book ID: 1
+2026-07-11 14:00:14 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 1
+2026-07-11 14:00:14 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-11 14:00:14 | INFO | util.jwt_util | Token verified successfully
+2026-07-11 14:00:14 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-11 14:00:14 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-07-11 14:00:14 | INFO | dao.member_repository_impl | Member Added : John Doe
+2026-07-11 14:00:14 | INFO | dao.member_repository_impl | Member Updated : 1
+2026-07-11 14:00:15 | INFO | dao.member_repository_impl | Member Deleted : 1
+2026-07-11 14:00:15 | INFO | dao.user_repository_impl | User Added: test_user
+2026-07-11 14:00:15 | INFO | dao.user_repository_impl | User Updated: 1
+2026-07-11 14:00:15 | INFO | dao.user_repository_impl | User Deleted: 1
+2026-07-11 14:01:05 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 15:00:45 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 15:01:04 | INFO | util.jwt_util | Token generated for user: arjun
+2026-07-11 15:01:04 | INFO | util.session | Session started for arjun (member)
+2026-07-11 15:01:04 | INFO | util.auth_service | Login successful: arjun
+2026-07-11 15:01:10 | INFO | util.decorators | Member 'arjun' executed view_my_borrowed_books
+2026-07-11 15:01:34 | INFO | util.decorators | Member 'arjun' executed view_my_fine
+2026-07-11 15:01:43 | INFO | util.session | Session ended for arjun
+2026-07-11 15:01:43 | INFO | util.auth_service | User logged out: arjun
+2026-07-11 15:01:58 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 15:02:00 | WARNING | util.auth_service | Login failed - username not found: 
+2026-07-11 15:02:16 | INFO | util.jwt_util | Token generated for user: theo
+2026-07-11 15:02:16 | INFO | util.session | Session started for theo (librarian)
+2026-07-11 15:02:16 | INFO | util.auth_service | Login successful: theo
+2026-07-11 15:02:25 | INFO | util.session | Session ended for theo
+2026-07-11 15:02:25 | INFO | util.auth_service | User logged out: theo
+2026-07-11 15:02:28 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 15:02:36 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-11 15:02:36 | INFO | util.session | Session started for admin1 (admin)
+2026-07-11 15:02:36 | INFO | util.auth_service | Login successful: admin1
+2026-07-11 15:02:50 | INFO | util.decorators | Admin 'admin1' executed add_user
+2026-07-11 15:03:36 | INFO | util.decorators | Admin 'admin1' executed get_user_by_id
+2026-07-11 15:03:46 | INFO | util.decorators | Admin 'admin1' executed get_user_by_username
+2026-07-11 15:03:46 | ERROR | controller.user_controller | Error Details: Username 'kii' not found
+2026-07-11 15:04:06 | INFO | util.decorators | Admin 'admin1' executed get_all_users
+2026-07-11 15:04:06 | INFO | dao.user_repository_impl | All Users Retrieved Successfully
+2026-07-11 15:04:19 | INFO | util.decorators | Admin 'admin1' executed delete_user
+2026-07-11 15:04:19 | INFO | dao.user_repository_impl | User Deleted: 6
+2026-07-11 15:04:19 | INFO | service.user_service | User Service - User Deleted: 6
+2026-07-11 15:04:24 | INFO | util.decorators | Admin 'admin1' executed get_all_users
+2026-07-11 15:04:24 | INFO | dao.user_repository_impl | All Users Retrieved Successfully
+2026-07-11 15:04:33 | INFO | util.decorators | Admin 'admin1' executed get_user_by_id
+2026-07-11 15:04:38 | INFO | util.decorators | Admin 'admin1' executed update_user
+2026-07-11 15:04:38 | INFO | dao.user_repository_impl | User Updated: 3
+2026-07-11 15:04:38 | INFO | service.user_service | User Service - User Updated: 3
+2026-07-11 15:04:47 | INFO | util.decorators | Admin 'admin1' executed get_all_users
+2026-07-11 15:04:47 | INFO | dao.user_repository_impl | All Users Retrieved Successfully
+2026-07-11 15:08:21 | INFO | util.decorators | Admin 'admin1' executed add_book
+2026-07-11 15:08:48 | INFO | util.decorators | Admin 'admin1' executed add_book
+2026-07-11 15:09:07 | INFO | util.decorators | Admin 'admin1' executed add_book
+2026-07-11 15:09:07 | INFO | dao.book_repository_impl | Book Added | Title=Java | ISBN=678-456714563
+2026-07-11 15:09:07 | INFO | service.book_service | Book Added | Title=Java | ISBN=678-456714563
+2026-07-11 15:09:10 | INFO | util.iterators | BookIterator created with 9 books
+2026-07-11 15:09:10 | INFO | util.iterators | BookIterator reached end of collection
+2026-07-11 15:16:51 | INFO | util.decorators | Admin 'admin1' executed update_book
+2026-07-11 15:17:39 | INFO | util.decorators | Admin 'admin1' executed add_book
+2026-07-11 16:13:12 | INFO | util.session | Session ended for admin1
+2026-07-11 16:13:12 | INFO | util.auth_service | User logged out: admin1
+2026-07-11 16:13:15 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 16:13:35 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-11 16:13:35 | INFO | util.session | Session started for admin1 (admin)
+2026-07-11 16:13:35 | INFO | util.auth_service | Login successful: admin1
+2026-07-11 16:13:50 | INFO | util.decorators | Admin 'admin1' executed update_book
+2026-07-11 16:13:50 | INFO | dao.book_repository_impl | Book Updated | ID=1
+2026-07-11 16:13:50 | INFO | service.book_service | Book Updated | ID=1 | Title=Python for Beginners
+2026-07-11 16:14:28 | INFO | util.decorators | Admin 'admin1' executed add_book
+2026-07-11 16:16:08 | INFO | util.session | Session ended for admin1
+2026-07-11 16:16:08 | INFO | util.auth_service | User logged out: admin1
+2026-07-11 16:16:10 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 16:16:17 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-11 16:16:17 | INFO | util.session | Session started for admin1 (admin)
+2026-07-11 16:16:17 | INFO | util.auth_service | Login successful: admin1
+2026-07-11 16:16:51 | INFO | util.decorators | Admin 'admin1' executed update_book
+2026-07-11 16:17:18 | INFO | util.decorators | Admin 'admin1' executed update_book
+2026-07-11 16:19:30 | INFO | util.decorators | Admin 'admin1' executed issue_book
+2026-07-11 16:19:30 | INFO | dao.issue_repository_impl | Book Issued - Member ID: 19, Book ID: 12
+2026-07-11 16:19:30 | INFO | service.issue_service | Issue Service - Book Issued: 12
+2026-07-11 16:20:08 | INFO | util.decorators | Admin 'admin1' executed issue_book
+2026-07-11 16:20:08 | ERROR | controller.issue_controller | Error Details: Book 'Java' is currently unavailable
+2026-07-11 16:20:21 | INFO | util.decorators | Admin 'admin1' executed get_all_issued_books
+2026-07-11 16:20:32 | INFO | util.decorators | Admin 'admin1' executed get_overdue_records
+2026-07-11 16:20:32 | INFO | util.generators | Generating overdue book records
+2026-07-11 16:20:32 | INFO | util.generators | Overdue Record Found: 3
+2026-07-11 16:20:32 | INFO | util.generators | Overdue Record Found: 4
+2026-07-11 16:20:32 | INFO | util.generators | Overdue Record Found: 8
+2026-07-11 16:21:28 | INFO | util.decorators | Admin 'admin1' executed return_book
+2026-07-11 16:21:28 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 16
+2026-07-11 16:21:28 | INFO | service.issue_service | Issue Service - Book Returned: 16
+2026-07-11 16:22:05 | INFO | util.decorators | Admin 'admin1' executed calculate_fine
+2026-07-11 16:22:16 | INFO | util.decorators | Admin 'admin1' executed get_fine_by_member
+2026-07-11 16:22:24 | INFO | util.session | Session ended for admin1
+2026-07-11 16:22:24 | INFO | util.auth_service | User logged out: admin1
+2026-07-11 18:16:00 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 18:16:09 | INFO | util.jwt_util | Token generated for user: theo
+2026-07-11 18:16:09 | INFO | util.session | Session started for theo (librarian)
+2026-07-11 18:16:09 | INFO | util.auth_service | Login successful: theo
+2026-07-11 18:16:14 | INFO | util.decorators | Librarian 'theo' executed get_all_issued_books
+2026-07-11 18:17:50 | INFO | util.session | Session ended for theo
+2026-07-11 18:17:50 | INFO | util.auth_service | User logged out: theo
+2026-07-11 18:17:52 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 18:17:56 | INFO | util.jwt_util | Token generated for user: theo
+2026-07-11 18:17:56 | INFO | util.session | Session started for theo (librarian)
+2026-07-11 18:17:56 | INFO | util.auth_service | Login successful: theo
+2026-07-11 18:18:08 | INFO | util.decorators | Librarian 'theo' executed get_all_issued_books
+2026-07-11 18:18:32 | INFO | util.decorators | Librarian 'theo' executed get_overdue_records
+2026-07-11 18:18:32 | ERROR | controller.issue_controller | Get Overdue Records Error: 'dict' object has no attribute 'is_overdue'
+2026-07-11 18:18:32 | INFO | util.generators | Generating overdue book records
+2026-07-11 18:20:21 | INFO | util.session | Session ended for theo
+2026-07-11 18:20:21 | INFO | util.auth_service | User logged out: theo
+2026-07-11 18:20:23 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 18:20:28 | INFO | util.jwt_util | Token generated for user: theo
+2026-07-11 18:20:28 | INFO | util.session | Session started for theo (librarian)
+2026-07-11 18:20:28 | INFO | util.auth_service | Login successful: theo
+2026-07-11 18:20:33 | INFO | util.decorators | Librarian 'theo' executed get_all_issued_books
+2026-07-11 18:20:42 | INFO | util.decorators | Librarian 'theo' executed get_overdue_records
+2026-07-11 18:20:42 | INFO | util.generators | Generating overdue book records
+2026-07-11 18:20:42 | INFO | util.generators | Overdue Record Found: 3
+2026-07-11 18:20:42 | INFO | util.generators | Overdue Record Found: 4
+2026-07-11 18:20:42 | INFO | util.generators | Overdue Record Found: 8
+2026-07-11 18:53:53 | INFO | util.session | Session ended for theo
+2026-07-11 18:53:53 | INFO | util.auth_service | User logged out: theo
+2026-07-11 18:53:55 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 18:54:08 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-11 18:54:08 | INFO | util.session | Session started for admin1 (admin)
+2026-07-11 18:54:08 | INFO | util.auth_service | Login successful: admin1
+2026-07-11 18:54:11 | INFO | util.session | Session ended for admin1
+2026-07-11 18:54:11 | INFO | util.auth_service | User logged out: admin1
+2026-07-11 18:54:13 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 18:54:18 | INFO | util.jwt_util | Token generated for user: theo
+2026-07-11 18:54:18 | INFO | util.session | Session started for theo (librarian)
+2026-07-11 18:54:18 | INFO | util.auth_service | Login successful: theo
+2026-07-11 18:54:24 | INFO | util.decorators | Librarian 'theo' executed get_all_issued_books
+2026-07-11 18:56:02 | INFO | util.decorators | Librarian 'theo' executed get_overdue_records
+2026-07-11 18:56:02 | INFO | util.generators | Generating overdue book records
+2026-07-11 18:56:02 | INFO | util.generators | Overdue Record Found: 3
+2026-07-11 18:56:02 | INFO | util.generators | Overdue Record Found: 4
+2026-07-11 18:56:02 | INFO | util.generators | Overdue Record Found: 8
+2026-07-11 18:59:52 | INFO | util.session | Session ended for theo
+2026-07-11 18:59:52 | INFO | util.auth_service | User logged out: theo
+2026-07-11 18:59:54 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 18:59:57 | INFO | util.jwt_util | Token generated for user: theo
+2026-07-11 18:59:57 | INFO | util.session | Session started for theo (librarian)
+2026-07-11 18:59:57 | INFO | util.auth_service | Login successful: theo
+2026-07-11 19:00:03 | INFO | util.decorators | Librarian 'theo' executed get_all_issued_books
+2026-07-11 19:00:52 | INFO | util.decorators | Librarian 'theo' executed get_overdue_records
+2026-07-11 19:00:52 | INFO | util.generators | Generating overdue book records
+2026-07-11 19:00:52 | INFO | util.generators | Overdue Record Found: 3
+2026-07-11 19:00:52 | INFO | util.generators | Overdue Record Found: 4
+2026-07-11 19:00:52 | INFO | util.generators | Overdue Record Found: 8
+2026-07-11 19:51:55 | INFO | util.session | Session ended for theo
+2026-07-11 19:51:55 | INFO | util.auth_service | User logged out: theo
+2026-07-11 19:52:00 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 19:52:00 | INFO | util.jwt_util | Token generated for user: admin
+2026-07-11 19:52:00 | INFO | util.session | Session started for admin (admin)
+2026-07-11 19:52:00 | INFO | util.auth_service | Login successful: admin
+2026-07-11 19:52:00 | WARNING | util.auth_service | Login failed - username not found: invalid_user
+2026-07-11 19:52:00 | WARNING | util.auth_service | Login failed - incorrect password for: admin
+2026-07-11 19:52:00 | INFO | dao.book_repository_impl | Book Added | Title=Clean Code | ISBN=9780132350884
+2026-07-11 19:52:00 | INFO | dao.book_repository_impl | Book Updated | ID=1
+2026-07-11 19:52:00 | INFO | dao.book_repository_impl | Book Deleted | ID=1
+2026-07-11 19:52:00 | ERROR | dao.book_repository_impl | Add Book Error : Database Error
+2026-07-11 19:52:00 | ERROR | dao.book_repository_impl | Update Book Error : Database Error
+2026-07-11 19:52:00 | ERROR | dao.book_repository_impl | Delete Book Error : Database Error
+2026-07-11 19:52:00 | INFO | service.fine_service | Fine calculated for Issue ID 1
+2026-07-11 19:52:00 | INFO | dao.fine_repository_impl | Fine Paid 1
+2026-07-11 19:52:00 | INFO | dao.issue_repository_impl | Book Issued - Member ID: 1, Book ID: 1
+2026-07-11 19:52:00 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 1
+2026-07-11 19:52:00 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-11 19:52:00 | INFO | util.jwt_util | Token verified successfully
+2026-07-11 19:52:00 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-11 19:52:00 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-07-11 19:52:00 | INFO | dao.member_repository_impl | Member Added : John Doe
+2026-07-11 19:52:00 | INFO | dao.member_repository_impl | Member Updated : 1
+2026-07-11 19:52:00 | INFO | dao.member_repository_impl | Member Deleted : 1
+2026-07-11 19:52:00 | INFO | dao.user_repository_impl | User Added: test_user
+2026-07-11 19:52:00 | INFO | dao.user_repository_impl | User Updated: 1
+2026-07-11 19:52:00 | INFO | dao.user_repository_impl | User Deleted: 1
+2026-07-11 19:53:35 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 19:53:35 | INFO | util.jwt_util | Token generated for user: admin
+2026-07-11 19:53:35 | INFO | util.session | Session started for admin (admin)
+2026-07-11 19:53:35 | INFO | util.auth_service | Login successful: admin
+2026-07-11 19:53:35 | WARNING | util.auth_service | Login failed - username not found: invalid_user
+2026-07-11 19:53:35 | WARNING | util.auth_service | Login failed - incorrect password for: admin
+2026-07-11 19:53:35 | INFO | dao.book_repository_impl | Book Added | Title=Clean Code | ISBN=9780132350884
+2026-07-11 19:53:35 | INFO | dao.book_repository_impl | Book Updated | ID=1
+2026-07-11 19:53:35 | INFO | dao.book_repository_impl | Book Deleted | ID=1
+2026-07-11 19:53:36 | ERROR | dao.book_repository_impl | Add Book Error : Database Error
+2026-07-11 19:53:36 | ERROR | dao.book_repository_impl | Update Book Error : Database Error
+2026-07-11 19:53:36 | ERROR | dao.book_repository_impl | Delete Book Error : Database Error
+2026-07-11 19:53:36 | INFO | service.fine_service | Fine calculated for Issue ID 1
+2026-07-11 19:53:36 | INFO | dao.fine_repository_impl | Fine Paid 1
+2026-07-11 19:53:36 | INFO | dao.issue_repository_impl | Book Issued - Member ID: 1, Book ID: 1
+2026-07-11 19:53:36 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 1
+2026-07-11 19:53:36 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-11 19:53:36 | INFO | util.jwt_util | Token verified successfully
+2026-07-11 19:53:36 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-11 19:53:36 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-07-11 19:53:36 | INFO | dao.member_repository_impl | Member Added : John Doe
+2026-07-11 19:53:36 | INFO | dao.member_repository_impl | Member Updated : 1
+2026-07-11 19:53:36 | INFO | dao.member_repository_impl | Member Deleted : 1
+2026-07-11 19:53:36 | INFO | dao.user_repository_impl | User Added: test_user
+2026-07-11 19:53:36 | INFO | dao.user_repository_impl | User Updated: 1
+2026-07-11 19:53:36 | INFO | dao.user_repository_impl | User Deleted: 1
+2026-07-11 19:53:38 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 19:53:45 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-11 19:53:45 | INFO | util.session | Session started for admin1 (admin)
+2026-07-11 19:53:45 | INFO | util.auth_service | Login successful: admin1
+2026-07-11 19:54:17 | INFO | util.decorators | Admin 'admin1' executed update_book
+2026-07-11 20:04:28 | INFO | util.session | Session ended for admin1
+2026-07-11 20:04:28 | INFO | util.auth_service | User logged out: admin1
+2026-07-11 20:04:30 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 20:04:38 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 20:04:38 | INFO | util.jwt_util | Token generated for user: admin
+2026-07-11 20:04:38 | INFO | util.session | Session started for admin (admin)
+2026-07-11 20:04:38 | INFO | util.auth_service | Login successful: admin
+2026-07-11 20:04:38 | WARNING | util.auth_service | Login failed - username not found: invalid_user
+2026-07-11 20:04:38 | WARNING | util.auth_service | Login failed - incorrect password for: admin
+2026-07-11 20:04:38 | INFO | dao.book_repository_impl | Book Added | Title=Clean Code | ISBN=9780132350884
+2026-07-11 20:04:38 | INFO | dao.book_repository_impl | Book Updated | ID=1
+2026-07-11 20:04:38 | INFO | dao.book_repository_impl | Book Deleted | ID=1
+2026-07-11 20:04:38 | ERROR | dao.book_repository_impl | Add Book Error : Database Error
+2026-07-11 20:04:38 | ERROR | dao.book_repository_impl | Update Book Error : Database Error
+2026-07-11 20:04:38 | ERROR | dao.book_repository_impl | Delete Book Error : Database Error
+2026-07-11 20:04:38 | INFO | service.fine_service | Fine calculated for Issue ID 1
+2026-07-11 20:04:38 | INFO | dao.fine_repository_impl | Fine Paid 1
+2026-07-11 20:04:38 | INFO | dao.issue_repository_impl | Book Issued - Member ID: 1, Book ID: 1
+2026-07-11 20:04:38 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 1
+2026-07-11 20:04:38 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-11 20:04:38 | INFO | util.jwt_util | Token verified successfully
+2026-07-11 20:04:38 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-11 20:04:38 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-07-11 20:04:38 | INFO | dao.member_repository_impl | Member Added : John Doe
+2026-07-11 20:04:38 | INFO | dao.member_repository_impl | Member Updated : 1
+2026-07-11 20:04:38 | INFO | dao.member_repository_impl | Member Deleted : 1
+2026-07-11 20:04:38 | INFO | dao.user_repository_impl | User Added: test_user
+2026-07-11 20:04:38 | INFO | dao.user_repository_impl | User Updated: 1
+2026-07-11 20:04:38 | INFO | dao.user_repository_impl | User Deleted: 1
+2026-07-11 20:30:51 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 20:30:51 | INFO | util.jwt_util | Token generated for user: admin
+2026-07-11 20:30:51 | INFO | util.session | Session started for admin (admin)
+2026-07-11 20:30:51 | INFO | util.auth_service | Login successful: admin
+2026-07-11 20:30:51 | WARNING | util.auth_service | Login failed - username not found: invalid_user
+2026-07-11 20:30:51 | WARNING | util.auth_service | Login failed - incorrect password for: admin
+2026-07-11 20:30:51 | INFO | dao.book_repository_impl | Book Added | Title=Clean Code | ISBN=9780132350884
+2026-07-11 20:30:51 | INFO | dao.book_repository_impl | Book Updated | ID=1
+2026-07-11 20:30:51 | INFO | dao.book_repository_impl | Book Deleted | ID=1
+2026-07-11 20:30:51 | ERROR | dao.book_repository_impl | Add Book Error : Database Error
+2026-07-11 20:30:51 | ERROR | dao.book_repository_impl | Update Book Error : Database Error
+2026-07-11 20:30:51 | ERROR | dao.book_repository_impl | Delete Book Error : Database Error
+2026-07-11 20:30:51 | INFO | service.fine_service | Fine calculated for Issue ID 1
+2026-07-11 20:30:51 | INFO | dao.fine_repository_impl | Fine Paid 1
+2026-07-11 20:30:51 | INFO | dao.issue_repository_impl | Book Issued - Member ID: 1, Book ID: 1
+2026-07-11 20:30:51 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 1
+2026-07-11 20:30:51 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-11 20:30:51 | INFO | util.jwt_util | Token verified successfully
+2026-07-11 20:30:51 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-11 20:30:51 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-07-11 20:30:51 | INFO | dao.member_repository_impl | Member Added : John Doe
+2026-07-11 20:30:51 | INFO | dao.member_repository_impl | Member Updated : 1
+2026-07-11 20:30:51 | INFO | dao.member_repository_impl | Member Deleted : 1
+2026-07-11 20:30:51 | INFO | dao.user_repository_impl | User Added: test_user
+2026-07-11 20:30:51 | INFO | dao.user_repository_impl | User Updated: 1
+2026-07-11 20:30:51 | INFO | dao.user_repository_impl | User Deleted: 1
+2026-07-11 20:30:55 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 20:31:00 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-11 20:31:00 | INFO | util.session | Session started for admin1 (admin)
+2026-07-11 20:31:00 | INFO | util.auth_service | Login successful: admin1
+2026-07-11 20:31:07 | INFO | util.decorators | Admin 'admin1' executed get_user_by_id
+2026-07-11 20:31:07 | ERROR | controller.user_controller | Error Details: User ID 90 not found
+2026-07-11 20:31:30 | INFO | util.decorators | Admin 'admin1' executed delete_user
+2026-07-11 20:31:30 | INFO | dao.user_repository_impl | User Deleted: 9
+2026-07-11 20:31:30 | INFO | service.user_service | User Service - User Deleted: 9
+2026-07-11 20:31:34 | INFO | util.decorators | Admin 'admin1' executed get_all_users
+2026-07-11 20:31:34 | INFO | dao.user_repository_impl | All Users Retrieved Successfully
+2026-07-11 22:15:30 | INFO | util.session | Session ended for admin1
+2026-07-11 22:15:30 | INFO | util.auth_service | User logged out: admin1
+2026-07-11 22:15:36 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 22:15:36 | INFO | util.jwt_util | Token generated for user: admin
+2026-07-11 22:15:36 | INFO | util.session | Session started for admin (admin)
+2026-07-11 22:15:36 | INFO | util.auth_service | Login successful: admin
+2026-07-11 22:15:36 | WARNING | util.auth_service | Login failed - username not found: invalid_user
+2026-07-11 22:15:36 | WARNING | util.auth_service | Login failed - incorrect password for: admin
+2026-07-11 22:15:36 | INFO | dao.book_repository_impl | Book Added | Title=Clean Code | ISBN=9780132350884
+2026-07-11 22:15:36 | INFO | dao.book_repository_impl | Book Updated | ID=1
+2026-07-11 22:15:36 | INFO | dao.book_repository_impl | Book Deleted | ID=1
+2026-07-11 22:15:36 | ERROR | dao.book_repository_impl | Add Book Error : Database Error
+2026-07-11 22:15:36 | ERROR | dao.book_repository_impl | Update Book Error : Database Error
+2026-07-11 22:15:36 | ERROR | dao.book_repository_impl | Delete Book Error : Database Error
+2026-07-11 22:15:36 | INFO | service.fine_service | Fine calculated for Issue ID 1
+2026-07-11 22:15:36 | INFO | dao.fine_repository_impl | Fine Paid 1
+2026-07-11 22:15:36 | INFO | dao.issue_repository_impl | Book Issued - Member ID: 1, Book ID: 1
+2026-07-11 22:15:36 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 1
+2026-07-11 22:15:36 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-11 22:15:36 | INFO | util.jwt_util | Token verified successfully
+2026-07-11 22:15:36 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-11 22:15:36 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-07-11 22:15:36 | INFO | dao.member_repository_impl | Member Added : John Doe
+2026-07-11 22:15:36 | INFO | dao.member_repository_impl | Member Updated : 1
+2026-07-11 22:15:36 | INFO | dao.member_repository_impl | Member Deleted : 1
+2026-07-11 22:15:36 | INFO | dao.user_repository_impl | User Added: test_user
+2026-07-11 22:15:36 | INFO | dao.user_repository_impl | User Updated: 1
+2026-07-11 22:15:36 | INFO | dao.user_repository_impl | User Deleted: 1
+2026-07-11 22:24:55 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 22:24:55 | INFO | util.jwt_util | Token generated for user: admin
+2026-07-11 22:24:55 | INFO | util.session | Session started for admin (admin)
+2026-07-11 22:24:55 | INFO | util.auth_service | Login successful: admin
+2026-07-11 22:24:55 | WARNING | util.auth_service | Login failed - username not found: invalid_user
+2026-07-11 22:24:55 | WARNING | util.auth_service | Login failed - incorrect password for: admin
+2026-07-11 22:24:55 | INFO | dao.book_repository_impl | Book Added | Title=Clean Code | ISBN=9780132350884
+2026-07-11 22:24:55 | INFO | dao.book_repository_impl | Book Updated | ID=1
+2026-07-11 22:24:55 | INFO | dao.book_repository_impl | Book Deleted | ID=1
+2026-07-11 22:24:55 | ERROR | dao.book_repository_impl | Add Book Error : Database Error
+2026-07-11 22:24:55 | ERROR | dao.book_repository_impl | Update Book Error : Database Error
+2026-07-11 22:24:55 | ERROR | dao.book_repository_impl | Delete Book Error : Database Error
+2026-07-11 22:24:55 | INFO | service.fine_service | Fine calculated for Issue ID 1
+2026-07-11 22:24:55 | INFO | dao.fine_repository_impl | Fine Paid 1
+2026-07-11 22:24:55 | INFO | dao.issue_repository_impl | Book Issued - Member ID: 1, Book ID: 1
+2026-07-11 22:24:55 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 1
+2026-07-11 22:24:55 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-11 22:24:55 | INFO | util.jwt_util | Token verified successfully
+2026-07-11 22:24:55 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-11 22:24:55 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-07-11 22:24:55 | INFO | dao.member_repository_impl | Member Added : John Doe
+2026-07-11 22:24:55 | INFO | dao.member_repository_impl | Member Updated : 1
+2026-07-11 22:24:55 | INFO | dao.member_repository_impl | Member Deleted : 1
+2026-07-11 22:24:55 | INFO | dao.user_repository_impl | User Added: test_user
+2026-07-11 22:24:55 | INFO | dao.user_repository_impl | User Updated: 1
+2026-07-11 22:24:55 | INFO | dao.user_repository_impl | User Deleted: 1
+2026-07-11 22:50:14 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 22:51:05 | INFO | util.jwt_util | Token generated for user: theo
+2026-07-11 22:51:05 | INFO | util.session | Session started for theo (librarian)
+2026-07-11 22:51:05 | INFO | util.auth_service | Login successful: theo
+2026-07-11 22:51:23 | INFO | util.decorators | Librarian 'theo' executed delete_member
+2026-07-11 22:51:23 | INFO | dao.member_repository_impl | Member Deleted : 10
+2026-07-11 22:51:23 | INFO | service.member_service | Member Service - Member Deleted: 10
+2026-07-11 22:51:58 | INFO | util.decorators | Librarian 'theo' executed delete_member
+2026-07-11 22:51:58 | INFO | dao.member_repository_impl | Member Deleted : 13
+2026-07-11 22:51:58 | INFO | service.member_service | Member Service - Member Deleted: 13
+2026-07-11 22:52:29 | INFO | util.decorators | Librarian 'theo' executed delete_member
+2026-07-11 22:52:29 | ERROR | dao.member_repository_impl | Delete Member Error : 1451 (23000): Cannot delete or update a parent row: a foreign key constraint fails (`smart_library_db`.`issuerecords`, CONSTRAINT `fk_issue_member` FOREIGN KEY (`member_id`) REFERENCES `members` (`member_id`) ON DELETE RESTRICT ON UPDATE CASCADE)
+2026-07-11 22:52:29 | ERROR | controller.member_controller | 1451 (23000): Cannot delete or update a parent row: a foreign key constraint fails (`smart_library_db`.`issuerecords`, CONSTRAINT `fk_issue_member` FOREIGN KEY (`member_id`) REFERENCES `members` (`member_id`) ON DELETE RESTRICT ON UPDATE CASCADE)
+2026-07-11 22:53:32 | INFO | util.decorators | Librarian 'theo' executed return_book
+2026-07-11 22:53:32 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 11
+2026-07-11 22:53:32 | INFO | service.issue_service | Issue Service - Book Returned: 11
+2026-07-11 22:53:53 | INFO | util.decorators | Librarian 'theo' executed delete_member
+2026-07-11 22:53:53 | ERROR | dao.member_repository_impl | Delete Member Error : 1451 (23000): Cannot delete or update a parent row: a foreign key constraint fails (`smart_library_db`.`issuerecords`, CONSTRAINT `fk_issue_member` FOREIGN KEY (`member_id`) REFERENCES `members` (`member_id`) ON DELETE RESTRICT ON UPDATE CASCADE)
+2026-07-11 22:53:53 | ERROR | controller.member_controller | 1451 (23000): Cannot delete or update a parent row: a foreign key constraint fails (`smart_library_db`.`issuerecords`, CONSTRAINT `fk_issue_member` FOREIGN KEY (`member_id`) REFERENCES `members` (`member_id`) ON DELETE RESTRICT ON UPDATE CASCADE)
+2026-07-11 23:08:13 | INFO | util.decorators | Librarian 'theo' executed delete_member
+2026-07-11 23:08:13 | ERROR | dao.member_repository_impl | Delete Member Error : 1451 (23000): Cannot delete or update a parent row: a foreign key constraint fails (`smart_library_db`.`issuerecords`, CONSTRAINT `fk_issue_member` FOREIGN KEY (`member_id`) REFERENCES `members` (`member_id`) ON DELETE RESTRICT ON UPDATE CASCADE)
+2026-07-11 23:08:13 | ERROR | controller.member_controller | 1451 (23000): Cannot delete or update a parent row: a foreign key constraint fails (`smart_library_db`.`issuerecords`, CONSTRAINT `fk_issue_member` FOREIGN KEY (`member_id`) REFERENCES `members` (`member_id`) ON DELETE RESTRICT ON UPDATE CASCADE)
+2026-07-11 23:16:16 | INFO | util.session | Session ended for theo
+2026-07-11 23:16:16 | INFO | util.auth_service | User logged out: theo
+2026-07-11 23:16:19 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 23:16:29 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-11 23:16:29 | INFO | util.session | Session started for admin1 (admin)
+2026-07-11 23:16:29 | INFO | util.auth_service | Login successful: admin1
+2026-07-11 23:16:34 | INFO | util.session | Session ended for admin1
+2026-07-11 23:16:34 | INFO | util.auth_service | User logged out: admin1
+2026-07-11 23:16:57 | WARNING | util.auth_service | Login failed - username not found: uiyt
+2026-07-11 23:17:11 | WARNING | util.auth_service | Login failed - username not found: exist
+2026-07-11 23:20:12 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 23:20:20 | INFO | util.jwt_util | Token generated for user: theo
+2026-07-11 23:20:20 | INFO | util.session | Session started for theo (librarian)
+2026-07-11 23:20:20 | INFO | util.auth_service | Login successful: theo
+2026-07-11 23:20:24 | INFO | util.session | Session ended for theo
+2026-07-11 23:20:24 | INFO | util.auth_service | User logged out: theo
+2026-07-11 23:20:48 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-11 23:20:48 | INFO | util.session | Session started for admin1 (admin)
+2026-07-11 23:20:48 | INFO | util.auth_service | Login successful: admin1
+2026-07-11 23:20:52 | INFO | util.session | Session ended for admin1
+2026-07-11 23:20:52 | INFO | util.auth_service | User logged out: admin1
+2026-07-11 23:23:09 | INFO | util.db_connection | Database Connected Successfully
+2026-07-11 23:23:20 | INFO | util.jwt_util | Token generated for user: Raj
+2026-07-11 23:23:20 | INFO | util.session | Session started for Raj (member)
+2026-07-11 23:23:20 | INFO | util.auth_service | Login successful: Raj
+2026-07-11 23:23:26 | INFO | util.session | Session ended for Raj
+2026-07-11 23:23:26 | INFO | util.auth_service | User logged out: Raj
+2026-07-12 09:27:05 | INFO | util.db_connection | Database Connected Successfully
+2026-07-12 09:27:13 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-12 09:27:13 | INFO | util.session | Session started for admin1 (admin)
+2026-07-12 09:27:13 | INFO | util.auth_service | Login successful: admin1
+2026-07-12 09:27:34 | INFO | util.decorators | Admin 'admin1' executed add_user
+2026-07-12 09:27:34 | INFO | dao.user_repository_impl | User Added: diva
+2026-07-12 09:27:34 | INFO | service.user_service | User Service - User Added: diva
+2026-07-12 09:28:46 | INFO | util.decorators | Admin 'admin1' executed add_member
+2026-07-12 09:29:52 | INFO | util.decorators | Admin 'admin1' executed add_member
+2026-07-12 09:30:15 | INFO | util.decorators | Admin 'admin1' executed add_member
+2026-07-12 09:30:15 | INFO | dao.user_repository_impl | User Added: niaka
+2026-07-12 09:30:15 | INFO | dao.member_repository_impl | Member Added : Niaka Salt
+2026-07-12 09:30:15 | INFO | service.member_service | Member Service - Member Added: Niaka Salt
+2026-07-12 09:30:30 | INFO | util.decorators | Admin 'admin1' executed get_all_members
+2026-07-12 09:30:30 | INFO | dao.member_repository_impl | All Members Retrieved Successfully
+2026-07-12 09:30:57 | INFO | util.decorators | Admin 'admin1' executed delete_member
+2026-07-12 09:30:57 | ERROR | dao.member_repository_impl | Delete Member Error : 1451 (23000): Cannot delete or update a parent row: a foreign key constraint fails (`smart_library_db`.`issuerecords`, CONSTRAINT `fk_issue_member` FOREIGN KEY (`member_id`) REFERENCES `members` (`member_id`) ON DELETE RESTRICT ON UPDATE CASCADE)
+2026-07-12 09:30:57 | ERROR | controller.member_controller | 1451 (23000): Cannot delete or update a parent row: a foreign key constraint fails (`smart_library_db`.`issuerecords`, CONSTRAINT `fk_issue_member` FOREIGN KEY (`member_id`) REFERENCES `members` (`member_id`) ON DELETE RESTRICT ON UPDATE CASCADE)
+2026-07-12 09:32:38 | INFO | util.decorators | Admin 'admin1' executed delete_member
+2026-07-12 09:32:38 | INFO | dao.member_repository_impl | Member Deleted : 14
+2026-07-12 09:32:38 | INFO | service.member_service | Member Service - Member Deleted: 14
+2026-07-12 09:32:45 | INFO | util.decorators | Admin 'admin1' executed get_all_members
+2026-07-12 09:32:45 | INFO | dao.member_repository_impl | All Members Retrieved Successfully
+2026-07-12 09:33:04 | INFO | util.decorators | Admin 'admin1' executed delete_member
+2026-07-12 09:33:04 | ERROR | dao.member_repository_impl | Delete Member Error : 1451 (23000): Cannot delete or update a parent row: a foreign key constraint fails (`smart_library_db`.`issuerecords`, CONSTRAINT `fk_issue_member` FOREIGN KEY (`member_id`) REFERENCES `members` (`member_id`) ON DELETE RESTRICT ON UPDATE CASCADE)
+2026-07-12 09:33:04 | ERROR | controller.member_controller | 1451 (23000): Cannot delete or update a parent row: a foreign key constraint fails (`smart_library_db`.`issuerecords`, CONSTRAINT `fk_issue_member` FOREIGN KEY (`member_id`) REFERENCES `members` (`member_id`) ON DELETE RESTRICT ON UPDATE CASCADE)
+2026-07-12 09:47:34 | INFO | util.session | Session ended for admin1
+2026-07-12 09:47:34 | INFO | util.auth_service | User logged out: admin1
+2026-07-12 11:33:52 | INFO | util.db_connection | Database Connected Successfully
+2026-07-12 11:34:20 | INFO | util.jwt_util | Token generated for user: theo
+2026-07-12 11:34:20 | INFO | util.session | Session started for theo (librarian)
+2026-07-12 11:34:20 | INFO | util.auth_service | Login successful: theo
+2026-07-12 11:34:46 | INFO | util.decorators | Librarian 'theo' executed return_book
+2026-07-12 11:34:46 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 5
+2026-07-12 11:34:46 | INFO | service.issue_service | Issue Service - Book Returned: 5
+2026-07-12 11:35:16 | INFO | util.decorators | Librarian 'theo' executed return_book
+2026-07-12 11:35:16 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 6
+2026-07-12 11:35:16 | INFO | service.issue_service | Issue Service - Book Returned: 6
+2026-07-12 11:35:42 | INFO | util.decorators | Librarian 'theo' executed return_book
+2026-07-12 11:35:42 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 14
+2026-07-12 11:35:42 | INFO | service.issue_service | Issue Service - Book Returned: 14
+2026-07-12 11:35:46 | INFO | util.decorators | Librarian 'theo' executed return_book
+2026-07-12 11:35:46 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 14
+2026-07-12 11:35:46 | INFO | service.issue_service | Issue Service - Book Returned: 14
+2026-07-12 11:36:52 | INFO | util.decorators | Librarian 'theo' executed return_book
+2026-07-12 11:36:52 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 2
+2026-07-12 11:36:52 | INFO | service.issue_service | Issue Service - Book Returned: 2
+2026-07-12 11:37:05 | INFO | util.decorators | Librarian 'theo' executed return_book
+2026-07-12 11:37:05 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 14
+2026-07-12 11:37:05 | INFO | service.issue_service | Issue Service - Book Returned: 14
+2026-07-12 11:50:33 | INFO | util.session | Session ended for theo
+2026-07-12 11:50:33 | INFO | util.auth_service | User logged out: theo
+2026-07-12 11:50:40 | INFO | util.db_connection | Database Connected Successfully
+2026-07-12 11:50:47 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-12 11:50:47 | INFO | util.session | Session started for admin1 (admin)
+2026-07-12 11:50:47 | INFO | util.auth_service | Login successful: admin1
+2026-07-12 11:51:11 | INFO | util.decorators | Admin 'admin1' executed return_book
+2026-07-12 11:51:11 | ERROR | controller.issue_controller | Error Details: Book has already been returned
+2026-07-12 11:54:12 | INFO | util.decorators | Admin 'admin1' executed return_book
+2026-07-12 11:54:12 | ERROR | controller.issue_controller | Return Book Error: Issue Record ID 90 not found
+2026-07-12 11:54:47 | INFO | util.decorators | Admin 'admin1' executed pay_fine
+2026-07-12 11:54:47 | INFO | dao.fine_repository_impl | Fine Paid 5
+2026-07-12 11:54:47 | INFO | service.fine_service | Fine Paid 5
+2026-07-12 11:55:25 | INFO | util.decorators | Admin 'admin1' executed pay_fine
+2026-07-12 11:55:25 | INFO | dao.fine_repository_impl | Fine Paid 90
+2026-07-12 11:55:25 | INFO | service.fine_service | Fine Paid 90
+2026-07-12 12:01:34 | INFO | util.session | Session ended for admin1
+2026-07-12 12:01:34 | INFO | util.auth_service | User logged out: admin1
+2026-07-12 12:01:42 | INFO | util.db_connection | Database Connected Successfully
+2026-07-12 12:01:48 | INFO | util.jwt_util | Token generated for user: theo
+2026-07-12 12:01:48 | INFO | util.session | Session started for theo (librarian)
+2026-07-12 12:01:48 | INFO | util.auth_service | Login successful: theo
+2026-07-12 12:01:56 | INFO | util.decorators | Librarian 'theo' executed pay_fine
+2026-07-12 12:01:56 | ERROR | dao.fine_repository_impl | Fine ID 90 not found.
+2026-07-12 12:01:56 | ERROR | controller.fine_controller | Fine ID 90 not found.
+2026-07-12 12:06:27 | INFO | util.db_connection | Database Connected Successfully
+2026-07-12 12:06:33 | INFO | util.jwt_util | Token generated for user: theo
+2026-07-12 12:06:33 | INFO | util.session | Session started for theo (librarian)
+2026-07-12 12:06:33 | INFO | util.auth_service | Login successful: theo
+2026-07-12 12:07:36 | INFO | util.db_connection | Database Connected Successfully
+2026-07-12 12:07:39 | INFO | util.jwt_util | Token generated for user: theo
+2026-07-12 12:07:39 | INFO | util.session | Session started for theo (librarian)
+2026-07-12 12:07:39 | INFO | util.auth_service | Login successful: theo
+2026-07-12 12:07:54 | INFO | util.decorators | Librarian 'theo' executed pay_fine
+2026-07-12 12:07:54 | ERROR | dao.fine_repository_impl | Fine ID 1 not found.
+2026-07-12 12:07:54 | ERROR | controller.fine_controller | Fine ID 1 not found.
+2026-07-12 12:08:25 | INFO | util.db_connection | Database Connected Successfully
+2026-07-12 12:08:31 | INFO | util.jwt_util | Token generated for user: theo
+2026-07-12 12:08:31 | INFO | util.session | Session started for theo (librarian)
+2026-07-12 12:08:31 | INFO | util.auth_service | Login successful: theo
+2026-07-12 12:08:42 | INFO | util.decorators | Librarian 'theo' executed pay_fine
+2026-07-12 12:08:42 | INFO | dao.fine_repository_impl | Fine Paid 3
+2026-07-12 12:08:42 | INFO | service.fine_service | Fine Paid 3
+2026-07-12 12:10:07 | INFO | util.decorators | Librarian 'theo' executed pay_fine
+2026-07-12 12:10:07 | ERROR | dao.fine_repository_impl | Fine ID 3 not found.
+2026-07-12 12:10:07 | ERROR | controller.fine_controller | Fine ID 3 not found.
+2026-07-12 12:24:49 | INFO | util.session | Session ended for theo
+2026-07-12 12:24:49 | INFO | util.auth_service | User logged out: theo
+2026-07-12 12:25:16 | INFO | util.db_connection | Database Connected Successfully
+2026-07-12 12:25:20 | INFO | util.jwt_util | Token generated for user: theo
+2026-07-12 12:25:20 | INFO | util.session | Session started for theo (librarian)
+2026-07-12 12:25:20 | INFO | util.auth_service | Login successful: theo
+2026-07-12 12:25:26 | INFO | util.decorators | Librarian 'theo' executed pay_fine
+2026-07-12 12:25:26 | ERROR | dao.fine_repository_impl | Fine ID 90 not found.
+2026-07-12 12:25:26 | ERROR | controller.fine_controller | Fine ID 90 not found.
+2026-07-12 12:25:33 | INFO | util.decorators | Librarian 'theo' executed pay_fine
+2026-07-12 12:25:33 | ERROR | dao.fine_repository_impl | Fine has already been paid.
+2026-07-12 12:25:33 | ERROR | controller.fine_controller | Fine has already been paid.
+2026-07-12 12:26:37 | INFO | util.decorators | Librarian 'theo' executed update_book
+2026-07-12 12:26:37 | INFO | dao.book_repository_impl | Book Updated | ID=5
+2026-07-12 12:26:37 | INFO | service.book_service | Book Updated | ID=5 | Title=Automate the Boring Stuff
+2026-07-12 12:27:03 | INFO | util.decorators | Librarian 'theo' executed delete_book
+2026-07-12 12:27:10 | INFO | util.session | Session ended for theo
+2026-07-12 12:27:10 | INFO | util.auth_service | User logged out: theo
+2026-07-12 12:27:15 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-12 12:27:15 | INFO | util.session | Session started for admin1 (admin)
+2026-07-12 12:27:15 | INFO | util.auth_service | Login successful: admin1
+2026-07-12 12:27:37 | INFO | util.decorators | Admin 'admin1' executed get_user_by_id
+2026-07-12 12:27:37 | ERROR | controller.user_controller | Error Details: User ID 0 not found
+2026-07-12 12:27:48 | INFO | util.decorators | Admin 'admin1' executed get_member_by_id
+2026-07-12 12:32:25 | INFO | util.db_connection | Database Connected Successfully
+2026-07-12 12:32:32 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-12 12:32:32 | INFO | util.session | Session started for admin1 (admin)
+2026-07-12 12:32:32 | INFO | util.auth_service | Login successful: admin1
+2026-07-12 12:33:36 | INFO | util.decorators | Admin 'admin1' executed get_member_by_id
+2026-07-12 12:34:00 | INFO | util.session | Session ended for admin1
+2026-07-12 12:34:00 | INFO | util.auth_service | User logged out: admin1
+2026-07-12 13:04:22 | INFO | util.db_connection | Database Connected Successfully
+2026-07-12 13:04:22 | INFO | util.jwt_util | Token generated for user: admin
+2026-07-12 13:04:22 | INFO | util.session | Session started for admin (admin)
+2026-07-12 13:04:22 | INFO | util.auth_service | Login successful: admin
+2026-07-12 13:04:22 | WARNING | util.auth_service | Login failed - username not found: invalid_user
+2026-07-12 13:04:22 | WARNING | util.auth_service | Login failed - incorrect password for: admin
+2026-07-12 13:04:22 | INFO | dao.book_repository_impl | Book Added | Title=Clean Code | ISBN=9780132350884
+2026-07-12 13:04:22 | INFO | dao.book_repository_impl | Book Updated | ID=1
+2026-07-12 13:04:22 | INFO | dao.book_repository_impl | Book Deleted | ID=1
+2026-07-12 13:04:22 | ERROR | dao.book_repository_impl | Add Book Error : Database Error
+2026-07-12 13:04:22 | ERROR | dao.book_repository_impl | Update Book Error : Database Error
+2026-07-12 13:04:22 | ERROR | dao.book_repository_impl | Delete Book Error : Database Error
+2026-07-12 13:04:22 | INFO | service.fine_service | Fine calculated for Issue ID 1
+2026-07-12 13:04:22 | ERROR | dao.fine_repository_impl | Fine has already been paid.
+2026-07-12 13:04:22 | INFO | dao.issue_repository_impl | Book Issued - Member ID: 1, Book ID: 1
+2026-07-12 13:04:22 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-12 13:04:22 | INFO | util.jwt_util | Token verified successfully
+2026-07-12 13:04:22 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-12 13:04:22 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-07-12 13:04:22 | INFO | dao.member_repository_impl | Member Added : John Doe
+2026-07-12 13:04:22 | INFO | dao.member_repository_impl | Member Updated : 1
+2026-07-12 13:04:22 | INFO | dao.member_repository_impl | Member Deleted : 1
+2026-07-12 13:04:22 | INFO | dao.user_repository_impl | User Added: test_user
+2026-07-12 13:04:22 | INFO | dao.user_repository_impl | User Updated: 1
+2026-07-12 13:04:22 | INFO | dao.user_repository_impl | User Deleted: 1
+2026-07-12 13:07:28 | INFO | util.db_connection | Database Connected Successfully
+2026-07-12 13:07:28 | INFO | util.jwt_util | Token generated for user: admin
+2026-07-12 13:07:28 | INFO | util.session | Session started for admin (admin)
+2026-07-12 13:07:28 | INFO | util.auth_service | Login successful: admin
+2026-07-12 13:07:28 | WARNING | util.auth_service | Login failed - username not found: invalid_user
+2026-07-12 13:07:28 | WARNING | util.auth_service | Login failed - incorrect password for: admin
+2026-07-12 13:07:28 | INFO | dao.book_repository_impl | Book Added | Title=Clean Code | ISBN=9780132350884
+2026-07-12 13:07:28 | INFO | dao.book_repository_impl | Book Updated | ID=1
+2026-07-12 13:07:28 | INFO | dao.book_repository_impl | Book Deleted | ID=1
+2026-07-12 13:07:29 | ERROR | dao.book_repository_impl | Add Book Error : Database Error
+2026-07-12 13:07:29 | ERROR | dao.book_repository_impl | Update Book Error : Database Error
+2026-07-12 13:07:29 | ERROR | dao.book_repository_impl | Delete Book Error : Database Error
+2026-07-12 13:07:29 | INFO | service.fine_service | Fine calculated for Issue ID 1
+2026-07-12 13:07:29 | INFO | dao.fine_repository_impl | Fine Paid 1
+2026-07-12 13:07:29 | INFO | dao.issue_repository_impl | Book Issued - Member ID: 1, Book ID: 1
+2026-07-12 13:07:29 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-12 13:07:29 | INFO | util.jwt_util | Token verified successfully
+2026-07-12 13:07:29 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-12 13:07:29 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-07-12 13:07:29 | INFO | dao.member_repository_impl | Member Added : John Doe
+2026-07-12 13:07:29 | INFO | dao.member_repository_impl | Member Updated : 1
+2026-07-12 13:07:29 | INFO | dao.member_repository_impl | Member Deleted : 1
+2026-07-12 13:07:29 | INFO | dao.user_repository_impl | User Added: test_user
+2026-07-12 13:07:29 | INFO | dao.user_repository_impl | User Updated: 1
+2026-07-12 13:07:29 | INFO | dao.user_repository_impl | User Deleted: 1
+2026-07-12 13:11:36 | INFO | util.db_connection | Database Connected Successfully
+2026-07-12 13:11:36 | INFO | util.jwt_util | Token generated for user: admin
+2026-07-12 13:11:36 | INFO | util.session | Session started for admin (admin)
+2026-07-12 13:11:36 | INFO | util.auth_service | Login successful: admin
+2026-07-12 13:11:36 | WARNING | util.auth_service | Login failed - username not found: invalid_user
+2026-07-12 13:11:36 | WARNING | util.auth_service | Login failed - incorrect password for: admin
+2026-07-12 13:11:36 | INFO | dao.book_repository_impl | Book Added | Title=Clean Code | ISBN=9780132350884
+2026-07-12 13:11:36 | INFO | dao.book_repository_impl | Book Updated | ID=1
+2026-07-12 13:11:37 | INFO | dao.book_repository_impl | Book Deleted | ID=1
+2026-07-12 13:11:37 | ERROR | dao.book_repository_impl | Add Book Error : Database Error
+2026-07-12 13:11:37 | ERROR | dao.book_repository_impl | Update Book Error : Database Error
+2026-07-12 13:11:37 | ERROR | dao.book_repository_impl | Delete Book Error : Database Error
+2026-07-12 13:11:37 | INFO | service.fine_service | Fine calculated for Issue ID 1
+2026-07-12 13:11:37 | INFO | dao.fine_repository_impl | Fine Paid 1
+2026-07-12 13:11:37 | INFO | dao.issue_repository_impl | Book Issued - Member ID: 1, Book ID: 1
+2026-07-12 13:11:37 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 1
+2026-07-12 13:11:37 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-12 13:11:37 | INFO | util.jwt_util | Token verified successfully
+2026-07-12 13:11:37 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-12 13:11:37 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-07-12 13:11:37 | INFO | dao.member_repository_impl | Member Added : John Doe
+2026-07-12 13:11:37 | INFO | dao.member_repository_impl | Member Updated : 1
+2026-07-12 13:11:37 | INFO | dao.member_repository_impl | Member Deleted : 1
+2026-07-12 13:11:37 | INFO | dao.user_repository_impl | User Added: test_user
+2026-07-12 13:11:37 | INFO | dao.user_repository_impl | User Updated: 1
+2026-07-12 13:11:37 | INFO | dao.user_repository_impl | User Deleted: 1
+2026-07-12 13:12:35 | INFO | util.db_connection | Database Connected Successfully
+2026-07-12 13:12:58 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-12 13:12:58 | INFO | util.session | Session started for admin1 (admin)
+2026-07-12 13:12:58 | INFO | util.auth_service | Login successful: admin1
+2026-07-12 13:13:12 | INFO | util.decorators | Admin 'admin1' executed issue_book
+2026-07-12 13:13:12 | INFO | dao.issue_repository_impl | Book Issued - Member ID: 19, Book ID: 3
+2026-07-12 13:13:12 | INFO | service.issue_service | Issue Service - Book Issued: 3
+2026-07-12 13:13:21 | INFO | util.decorators | Admin 'admin1' executed get_all_issued_books
+2026-07-12 13:13:58 | INFO | util.decorators | Admin 'admin1' executed return_book
+2026-07-12 13:13:58 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 17
+2026-07-12 13:13:58 | INFO | service.issue_service | Issue Service - Book Returned: 17
+2026-07-12 13:21:43 | INFO | util.session | Session ended for admin1
+2026-07-12 13:21:43 | INFO | util.auth_service | User logged out: admin1
