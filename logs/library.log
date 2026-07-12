@@ -1767,3 +1767,35 @@ Address cannot be empty.
 2026-07-12 13:13:58 | INFO | service.issue_service | Issue Service - Book Returned: 17
 2026-07-12 13:21:43 | INFO | util.session | Session ended for admin1
 2026-07-12 13:21:43 | INFO | util.auth_service | User logged out: admin1
+2026-07-12 13:51:17 | INFO | util.db_connection | Database Connected Successfully
+2026-07-12 13:51:17 | INFO | util.jwt_util | Token generated for user: admin
+2026-07-12 13:51:17 | INFO | util.session | Session started for admin (admin)
+2026-07-12 13:51:17 | INFO | util.auth_service | Login successful: admin
+2026-07-12 13:51:17 | WARNING | util.auth_service | Login failed - username not found: invalid_user
+2026-07-12 13:51:17 | WARNING | util.auth_service | Login failed - incorrect password for: admin
+2026-07-12 13:51:17 | INFO | dao.book_repository_impl | Book Added | Title=Clean Code | ISBN=9780132350884
+2026-07-12 13:51:17 | INFO | dao.book_repository_impl | Book Updated | ID=1
+2026-07-12 13:51:17 | INFO | dao.book_repository_impl | Book Deleted | ID=1
+2026-07-12 13:51:17 | ERROR | dao.book_repository_impl | Add Book Error : Database Error
+2026-07-12 13:51:17 | ERROR | dao.book_repository_impl | Update Book Error : Database Error
+2026-07-12 13:51:17 | ERROR | dao.book_repository_impl | Delete Book Error : Database Error
+2026-07-12 13:51:17 | INFO | service.fine_service | Fine calculated for Issue ID 1
+2026-07-12 13:51:17 | INFO | dao.fine_repository_impl | Fine Paid 1
+2026-07-12 13:51:17 | INFO | dao.issue_repository_impl | Book Issued - Member ID: 1, Book ID: 1
+2026-07-12 13:51:17 | INFO | dao.issue_repository_impl | Book Returned - Issue ID: 1
+2026-07-12 13:51:17 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-12 13:51:17 | INFO | util.jwt_util | Token verified successfully
+2026-07-12 13:51:17 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-12 13:51:17 | INFO | util.jwt_util | Token decoded for user: admin1
+2026-07-12 13:51:17 | INFO | dao.member_repository_impl | Member Added : John Doe
+2026-07-12 13:51:17 | INFO | dao.member_repository_impl | Member Updated : 1
+2026-07-12 13:51:17 | INFO | dao.member_repository_impl | Member Deleted : 1
+2026-07-12 13:51:17 | INFO | dao.user_repository_impl | User Added: test_user
+2026-07-12 13:51:17 | INFO | dao.user_repository_impl | User Updated: 1
+2026-07-12 13:51:17 | INFO | dao.user_repository_impl | User Deleted: 1
+2026-07-12 17:04:13 | INFO | util.db_connection | Database Connected Successfully
+2026-07-12 17:04:21 | INFO | util.jwt_util | Token generated for user: admin1
+2026-07-12 17:04:21 | INFO | util.session | Session started for admin1 (admin)
+2026-07-12 17:04:21 | INFO | util.auth_service | Login successful: admin1
+2026-07-12 17:06:41 | INFO | util.session | Session ended for admin1
+2026-07-12 17:06:41 | INFO | util.auth_service | User logged out: admin1

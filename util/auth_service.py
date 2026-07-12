@@ -16,24 +16,16 @@ class AuthService:
 
     def login(self, username, password):
         try:
-
             user = self.user_repo.get_user_by_username(username)
-
             if user is None:
-                logger.warning(
-                    f"Login failed - username not found: {username}"
-                )
+                logger.warning( f"Login failed - username not found: {username}")
                 print("Login Failed: Incorrect username or password")
                 return False
-
             entered_password_hash = hashlib.sha256(
                 password.encode()
             ).hexdigest()
 
-            if (
-                user.password != password
-                and user.password != entered_password_hash
-            ):
+            if (user.password != password and user.password != entered_password_hash):
                 logger.warning(
                     f"Login failed - incorrect password for: {username}"
                 )
@@ -45,17 +37,12 @@ class AuthService:
                 user.username,
                 user.role
             )
-
-        
             Session.login(
                 user.username,
                 user.role,
                 self.token
             )
-
-            logger.info(
-                f"Login successful: {username}"
-            )
+            logger.info( f"Login successful: {username}")
 
             return True
 
